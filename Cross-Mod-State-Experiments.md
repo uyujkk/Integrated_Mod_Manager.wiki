@@ -25,7 +25,7 @@ There is no universal per-mod serialization and restoration interface across the
 | v3.8.1 Hot Injection Lab | Snapshot and replace the complete `d3dx_user.ini`, then request an F10 reload | Also overwrites other mods and loader state; F10 may write stale in-memory values back first | Unreleased; discontinued |
 | v3.8.1 Persistent State Lab | Parse and merge scalar `global persist` values; separately test a temporary bridge INI and two manual F10 reloads | Handles only some numeric variables and cannot cover in-memory state, complex types, later command overrides, or loader-specific sequencing | Unreleased; discontinued |
 | v3.8.2 EFMI Resident Lab | Generate resident controlled mod copies and gate profiles through `$active_profile` | Only supports standard structures with provable complete gating; arbitrary compatibility, resource usage, and real-game behavior cannot be guaranteed | Unreleased; not generally viable |
-| v3.8.3—v3.8.5 directory junctions | Let the loader and library reference one physical mod directory | Works for configuration actually written inside the mod folder; does not cover root-level `d3dx_user.ini` or in-memory-only state | Released as an optional mode |
+| v3.8.3–current directory junctions | Let the loader and library reference one physical mod directory | Works for configuration actually written inside the mod folder; does not cover root-level `d3dx_user.ini` or in-memory-only state | Released as an optional mode and retained in v3.9.0 |
 
 ## 4. v3.8.1 Hot Injection Lab
 
@@ -79,7 +79,7 @@ Whole-file hot replacement is therefore not a safe, isolated, or universal per-m
 - Broad real-game validation and failure rollback were not completed.
 - Generated copies introduce additional synchronization work after an original mod is updated.
 
-## 7. Currently Supported v3.8.5 Approach
+## 7. Currently Supported v3.9.0 Approach
 
 Directory junctions solve the deep-copy deployment problem: the junction in the target Mods folder and the library mod refer to one physical directory. When the loader writes configuration inside that mod folder, it modifies the library files directly.
 
@@ -98,7 +98,7 @@ Directory junctions solve the deep-copy deployment problem: the junction in the 
 
 ## 8. Safety Boundary
 
-The released v3.8.5 application:
+The released v3.9.0 application:
 
 - does not read or write game-process memory;
 - does not inject DLLs;
@@ -118,7 +118,8 @@ The feature should only be reconsidered after the upstream environment provides 
 ## 10. Related Links
 
 - [[Wiki Home|Home]]
+- [[Experiment Archive|Experiment-Archive-Index]]
 - [[中文报告|跨-Mod-状态实验]]
-- [v3.8.5 Release](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v3.8.5)
-- [Complete source conclusion document](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/%E8%B7%A8Mod%E7%8A%B6%E6%80%81%E4%BF%9D%E5%AD%98%E8%AF%95%E9%AA%8C%E7%BB%93%E8%AE%BA.md)
-- [CHANGELOG](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/CHANGELOG.md)
+- [v3.9.0 Release](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v3.9.0)
+- [Complete source conclusion document](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/research/%E8%B7%A8Mod%E7%8A%B6%E6%80%81%E4%BF%9D%E5%AD%98%E8%AF%95%E9%AA%8C%E7%BB%93%E8%AE%BA.md)
+- [CHANGELOG](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md)

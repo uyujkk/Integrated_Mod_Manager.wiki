@@ -25,7 +25,7 @@
 | v3.8.1 Hot Injection Lab | 完整保存并替换 `d3dx_user.ini`，随后请求 F10 重载 | 会同时覆盖其他 Mod 与加载器状态；F10 可能先把旧内存值写回文件 | 未发布，停止采用 |
 | v3.8.1 Persistent State Lab | 解析并合并 `global persist` 标量；另行测试临时桥接 INI 和两次手动 F10 | 只能处理部分数值变量，无法覆盖纯内存状态、复杂类型、后续命令覆盖和不同加载器时序 | 未发布，停止采用 |
 | v3.8.2 EFMI Resident Lab | 生成常驻受控 Mod 副本，通过 `$active_profile` 门控多个方案 | 只适用于能够证明完整门控的标准结构；无法保证任意第三方 Mod 的兼容性、资源占用和真实游戏表现 | 未发布，暂时无法通用化 |
-| v3.8.3—v3.8.5 目录联接 | 让加载器和仓库引用同一个物理 Mod 目录 | 对 Mod 文件夹内部实际落盘的配置有效；不覆盖根目录 `d3dx_user.ini` 或纯内存状态 | 已作为可选模式发布 |
+| v3.8.3 至今的目录联接 | 让加载器和仓库引用同一个物理 Mod 目录 | 对 Mod 文件夹内部实际落盘的配置有效；不覆盖根目录 `d3dx_user.ini` 或纯内存状态 | 已作为可选模式发布，并由 v3.9.0 保留 |
 
 ## 4. v3.8.1 Hot Injection Lab
 
@@ -79,7 +79,7 @@
 - 没有完成足够范围的真实游戏验证和失败回滚验证。
 - 生成副本还会带来原 Mod 更新后的同步维护问题。
 
-## 7. v3.8.5 当前可用方案
+## 7. v3.9.0 当前可用方案
 
 目录联接解决原复制部署的“深拷贝”问题：目标 Mods 文件夹中的目录联接和仓库 Mod 指向同一个物理目录。因此，加载器写入 Mod 文件夹内部配置时，实际修改的就是仓库文件。
 
@@ -98,7 +98,7 @@
 
 ## 8. 安全边界
 
-v3.8.5 发布版：
+v3.9.0 发布版：
 
 - 不读取或写入游戏进程内存；
 - 不执行 DLL 注入；
@@ -118,7 +118,8 @@ XXMI/EFMI 和第三方 Mod 本身仍属于第三方游戏修改环境，本项�
 ## 10. 相关链接
 
 - [[Wiki 首页|Home]]
+- [[实验归档索引]]
 - [[English Report|Cross-Mod-State-Experiments]]
-- [v3.8.5 Release](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v3.8.5)
-- [源码中的完整结论文档](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/%E8%B7%A8Mod%E7%8A%B6%E6%80%81%E4%BF%9D%E5%AD%98%E8%AF%95%E9%AA%8C%E7%BB%93%E8%AE%BA.md)
-- [CHANGELOG](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/CHANGELOG.md)
+- [v3.9.0 Release](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v3.9.0)
+- [源码中的完整结论文档](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/research/%E8%B7%A8Mod%E7%8A%B6%E6%80%81%E4%BF%9D%E5%AD%98%E8%AF%95%E9%AA%8C%E7%BB%93%E8%AE%BA.md)
+- [CHANGELOG](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md)
