@@ -1,5 +1,7 @@
 # Stable Release v3.9.0
 
+> Historical page: original version facts are retained. Current stable 4.0.0 supports targeted offline combination/state restoration; see [[Home]] and [[Preset guide|Combination-and-State-Presets-v4.0]]. Universal live-state experiments are not re-enabled.
+
 > This page describes released functionality only. The v3.8.1–v3.8.2 cross-Mod internal-state experiments are not part of v3.9.0.
 
 ## Download and Start

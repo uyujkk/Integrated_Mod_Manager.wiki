@@ -1,53 +1,64 @@
 # Integrated Mod Manager Wiki
 
-这里是 Integrated Mod Manager 的 Wiki 导航页。正式版使用说明与历史实验记录已经分开：普通用户应优先阅读正式版文档，实验页面仅用于研究、复核和代码追溯。
+当前正式版 / Current stable release: **[v4.0.0](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.0.0)** · 2026-10-05
 
-This is the navigation hub for the Integrated Mod Manager Wiki. Supported release documentation is separated from historical experiments. Regular users should start with the stable documentation; experiment pages are for research, review, and source history only.
+使用根目录 `IntegratedModManager.exe` 启动。完整解压，保留 WinUI3 目录；需要 Windows x64 和 .NET 8 x64 运行时。
 
-## 当前正式版本 / Current Stable Release
+Run the root `IntegratedModManager.exe`. Fully extract and keep WinUI3; Windows x64 and the .NET 8 x64 runtime are required.
 
-**v3.9.0** 是当前正式版本。官方入口为 `IntegratedModManager.exe`。
+## 4.0 新功能 / What's New
 
-**v3.9.0** is the current stable release. The official entry point is `IntegratedModManager.exe`.
+- 默认文件列表，可切换封面视图和独立组合预设工作区。
+- 保存已启用 Mod 组合及持久参数；先恢复组合，再回写匹配的 `d3dx_user.ini` 参数。
+- 调整搜索、预览、快捷键和部署位置；列表局部滚动，底部状态栏更紧凑。
+- Files by default, switchable Covers, and a dedicated Combination Presets workspace.
+- Save enabled Mods with persistent values; restore the set first, then matching `d3dx_user.ini` values.
+- Clearer browsing, details, and deployment, panel-local scrolling, and a compact status bar.
 
-- [下载最新版 / Download the latest release](https://github.com/uyujkk/Integrated_Mod_Manager/releases/latest)
-- [[中文：v3.9.0 正式版|正式版-v3.9.0]]
-- [[English: Stable v3.9.0|Stable-Release-v3.9.0]]
-- [中文详细用户手册](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.zh-CN.md)
+## 开始使用 / Get Started
+
+- [[中文：4.0 正式版|正式版-v4.0.0]]
+- [[English: Stable 4.0|Stable-Release-v4.0.0]]
+- [[中文：组合与状态预设|组合与状态预设-v4.0]]
+- [[English: Combination and State Presets|Combination-and-State-Presets-v4.0]]
+- [[中文：升级到 4.0|升级到-v4.0]]
+- [[English: Upgrade to 4.0|Upgrade-to-v4.0]]
+- [中文完整手册](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/用户手册.zh-CN.md)
 - [Complete English User Guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/User-Guide.en.md)
 
 ## 支持范围 / Support Boundary
 
-| 内容 / Area | 正式支持 / Status |
+| 内容 / Area | 范围 / Boundary |
 | --- | --- |
-| 多仓库、复制部署、配置方案、在线浏览与更新 | Supported |
-| 可选 Windows 目录联接部署 | Supported; only preserves writes made inside the linked Mod folder |
-| Mod `.ini` 快捷键只读识别与可读说明 | Supported, with defensive parsing limits |
-| 最小化到系统托盘、响应式界面、v3.9.0 自动更新 | Supported |
-| 任意第三方 Mod 内部 `$变量` 的通用自动恢复 | **Not supported** |
-| 游戏进程内存读写、DLL 注入、反作弊绕过 | **Not implemented** |
+| 仓库、复制/联接部署、在线下载、更新、备份 / Repositories and deployment | Retained |
+| 文件、封面、组合预设 / Files, Covers, Presets | Available in 4.0 |
+| 单 Mod 状态槽位、组合与参数 / Individual slots and combinations | Recognized numeric `global persist`, matched by Mod namespace |
+| Mod 原始 INI / Original Mod INIs | Read for declarations; never rewritten by state restoration |
+| 其他 Mod 参数 / Unrelated runtime values | Preserved during targeted restoration |
+| 任意 Mod 通用热恢复 / Universal live-state restoration | Not supported |
+| 游戏内存读写、注入、自动 F10 / Memory access, injection, synthetic F10 | Not implemented |
 
-目录联接解决的是“复制后配置写不回仓库”的文件同步问题。它不等同于恢复 EFMI 根目录的 `d3dx_user.ini`，也不能恢复只存在于游戏进程内存中的状态。
+保存前先让加载器落盘（通常为 F10）；恢复前退出游戏和加载器。参数备份在原文件旁，部署撤销不等于撤销参数。文件验证不代表所有游戏画面已验证；不保证所有 Mod 兼容，也不承诺账号零风险。
 
-Directory junctions solve file synchronization for data written inside a Mod folder. They do not restore EFMI's root-level `d3dx_user.ini` or state that exists only in game memory.
+Have the loader save before capture (usually F10), and exit the game and loader before restoring. Parameter backups are beside the file; deployment Undo does not undo parameters. File checks are not proof of every game's rendering, universal compatibility, or absence of account risk.
 
-## 实验归档 / Experiment Archive
+## 历史版本与实验 / History and Experiments
 
-v3.8.1–v3.8.2 的三条跨 Mod 内部状态路线已经作为独立 `archive/...` 分支保存。它们没有合并进 `main`，没有标签或 Release，也不会被自动更新下载。
+[4.0-beta](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.0-beta) 与 [3.9.5](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v3.9.5) 保留为独立历史版本。Beta 不接入自动更新；正式版可以检查更新。
 
-The three v3.8.1–v3.8.2 cross-Mod internal-state approaches are preserved on separate `archive/...` branches. They are not merged into `main`, have no tag or Release, and are not delivered by automatic updates.
+The separate beta and previous stable release remain available. The beta has no app self-updates; the stable app uses the normal update channel.
 
-- [[中文实验归档索引|实验归档索引]]
-- [[English Experiment Archive|Experiment-Archive-Index]]
-- [[中文实验结论|跨-Mod-状态实验]]
-- [[English Experiment Conclusions|Cross-Mod-State-Experiments]]
-- [[中文详细开发记录|v3.8.1-到-v3.8.2-实验开发记录]]
-- [[Detailed English Development Notes|v3.8.1-to-v3.8.2-Experiment-Development-Notes]]
+v3.8.1–v3.8.2 的三条实验仍在 `archive/...` 分支，没有作为原型合并发布。4.0 使用定向、离线参数恢复，不重新启用整文件热覆盖、双 F10 桥接或常驻控制器。以下页面保留历史事实，不代表当前 4.0 的全部功能。
 
-## 项目入口 / Project Links
+The three archived prototypes remain separate. 4.0 uses targeted offline restoration, not whole-file hot replacement, a double-F10 bridge, or a resident controller. Historical pages retain their original findings.
 
-- [Source repository](https://github.com/uyujkk/Integrated_Mod_Manager)
-- [Documentation center](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs)
-- [Release history / 更新日志](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md)
-- [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
-- [Security policy](https://github.com/uyujkk/Integrated_Mod_Manager/security/policy)
+- [[中文归档索引|实验归档索引]] · [[English Archive|Experiment-Archive-Index]]
+- [[中文实验结论|跨-Mod-状态实验]] · [[English Findings|Cross-Mod-State-Experiments]]
+- [[中文开发记录|v3.8.1-到-v3.8.2-实验开发记录]] · [[English Notes|v3.8.1-to-v3.8.2-Experiment-Development-Notes]]
+- [[历史 v3.9.0|正式版-v3.9.0]] · [[Historical v3.9.0|Stable-Release-v3.9.0]]
+
+## 项目入口 / Project
+
+[Source](https://github.com/uyujkk/Integrated_Mod_Manager) · [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs) · [Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md) · [Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v4.0.0.md) · [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
+
+维护者 / Maintainer: uyujkk。感谢 / Thanks to [CaramelizedCUDA](https://github.com/CaramelizedCUDA) for the existing Bandizip fallback ([PR #4](https://github.com/uyujkk/Integrated_Mod_Manager/pull/4)). Developer Tools remains a separate 3.9.5 application.

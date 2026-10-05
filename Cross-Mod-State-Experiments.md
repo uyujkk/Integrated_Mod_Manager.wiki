@@ -1,5 +1,7 @@
 # Cross-Mod Internal-State Persistence Experiments
 
+> Historical page: original version facts are retained. Current stable 4.0.0 supports targeted offline combination/state restoration; see [[Home]] and [[Preset guide|Combination-and-State-Presets-v4.0]]. Universal live-state experiments are not re-enabled.
+
 ## 1. Research Goal
 
 The manager was intended to remember clothing parts, colors, toggles, variants, and other internal options separately for each mod, then restore them when returning to that mod or applying a combined profile without requiring the user to repeat every in-game hotkey operation.
