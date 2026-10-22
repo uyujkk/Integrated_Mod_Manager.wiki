@@ -1,12 +1,29 @@
 # Integrated Mod Manager Wiki
 
-当前正式版 / Current stable release: **[v4.0.0](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.0.0)** · 2026-10-05
+当前正式版 / Current stable release: **[v4.4.0](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.4.0)** · 2026-10-22
 
 使用根目录 `IntegratedModManager.exe` 启动。完整解压，保留 WinUI3 目录；需要 Windows x64 和 .NET 8 x64 运行时。
 
 Run the root `IntegratedModManager.exe`. Fully extract and keep WinUI3; Windows x64 and the .NET 8 x64 runtime are required.
 
-## 4.0 新功能 / What's New
+## 4.4 新功能 / What's New in 4.4
+
+- **Mod 快捷键面板**：读取 Mod INI 中的 `[Key…]` 绑定，点击即可发送到游戏，不需要实体小键盘。
+- **置顶浮窗（Ctrl + Alt + K）**：不抢焦点，背景透明度和字体颜色可调；可切换已启用的 Mod、开关发送、保存预设。
+- **跟随出场角色**：为每个角色保存 HUD 参考图后自动切换对应 Mod。终末地需以管理员身份运行管理器，程序会提示并可一键重启。
+- Mod 更新后保留预览图（#14）、更新器支持超长路径（#16）、下载时按需创建角色文件夹（#6）。
+- **Mod shortcut panel:** click a Mod's INI `[Key…]` bindings to send them to the game; no numeric keypad needed.
+- **Always-on-top overlay (Ctrl + Alt + K):** focus-free, adjustable opacity and text colour; switch enabled Mods, toggle input and save presets.
+- **Follow the active character** with per-character HUD references. Endfield needs the manager to run as administrator; the app detects this and can restart elevated.
+- Preview images kept after updates (#14), long paths in the updater (#16), character folders created on download (#6).
+
+![Shortcut panel](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/shortcut-panel-v4.4.png)
+
+![Overlay](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/shortcut-overlay-v4.4.png)
+
+[中文发布说明 / Release notes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.4.0.md) · [快捷键面板说明](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/Mod-Shortcut-Panel.zh-CN.md) · [Shortcut Panel Guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/Mod-Shortcut-Panel.en.md)
+
+## 4.0 新功能 / What's New in 4.0
 
 - 默认文件列表，可切换封面视图和独立组合预设工作区。
 - 保存已启用 Mod 组合及持久参数；先恢复组合，再回写匹配的 `d3dx_user.ini` 参数。
@@ -17,6 +34,9 @@ Run the root `IntegratedModManager.exe`. Fully extract and keep WinUI3; Windows 
 
 ## 开始使用 / Get Started
 
+- [4.4 发布说明 / Release Notes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.4.0.md)
+- [快捷键面板与置顶浮窗](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/Mod-Shortcut-Panel.zh-CN.md) · [Shortcut Panel and Overlay](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/Mod-Shortcut-Panel.en.md)
+- [内置终末地启动与风险 / Integrated Endfield Launch](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/Endfield-Bridge.md)
 - [[中文：4.0 正式版|正式版-v4.0.0]]
 - [[English: Stable 4.0|Stable-Release-v4.0.0]]
 - [[中文：组合与状态预设|组合与状态预设-v4.0]]
@@ -59,6 +79,6 @@ The three archived prototypes remain separate. 4.0 uses targeted offline restora
 
 ## 项目入口 / Project
 
-[Source](https://github.com/uyujkk/Integrated_Mod_Manager) · [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs) · [Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md) · [Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v4.0.0.md) · [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
+[Source](https://github.com/uyujkk/Integrated_Mod_Manager) · [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs) · [Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md) · [Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v4.4.0.md) · [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
 
 维护者 / Maintainer: uyujkk。感谢 / Thanks to [CaramelizedCUDA](https://github.com/CaramelizedCUDA) for the existing Bandizip fallback ([PR #4](https://github.com/uyujkk/Integrated_Mod_Manager/pull/4)). Developer Tools remains a separate 3.9.5 application.
