@@ -10,9 +10,9 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 
 | 内容 / Topic | 中文 | English |
 | --- | --- | --- |
-| 当前版本与已知问题 / Release and known issues | [4.5.2 正式版](正式版-v4.5.2) | [Stable 4.5.2](Stable-Release-v4.5.2) |
-| 安装、升级与校验 / Install, upgrade and verify | [升级到 4.5.2](升级到-v4.5.2) | [Upgrade to 4.5.2](Upgrade-to-v4.5.2) |
-| 仓库、组合与单 Mod 状态 / Repository, combinations and single-Mod state | [4.5 组合与状态预设](组合与状态预设-v4.5) | [4.5 Combination and State Presets](Combination-and-State-Presets-v4.5) |
+| 当前版本与已知问题 / Release and known issues | [4.5.2 正式版](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/正式版-v4.5.2) | [Stable 4.5.2](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Stable-Release-v4.5.2) |
+| 安装、升级与校验 / Install, upgrade and verify | [升级到 4.5.2](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/升级到-v4.5.2) | [Upgrade to 4.5.2](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Upgrade-to-v4.5.2) |
+| 仓库、组合与单 Mod 状态 / Repository, combinations and single-Mod state | [4.5 组合与状态预设](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/组合与状态预设-v4.5) | [4.5 Combination and State Presets](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Combination-and-State-Presets-v4.5) |
 | 快捷键、浮窗与角色跟随 / Shortcuts, overlay and character following | [快捷键指南](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/guides/Mod-Shortcut-Panel.zh-CN.md) | [Shortcut Panel Guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/guides/Mod-Shortcut-Panel.en.md) |
 | 快速使用 / Quick start | [快速手册](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/guides/快速使用手册.md) | [Quick Start](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/guides/Quick-Start.en.md) |
 | 完整说明 / Full guide | [中文手册](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/guides/用户手册.zh-CN.md) | [User Guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/guides/User-Guide.en.md) |
