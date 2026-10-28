@@ -1,16 +1,16 @@
 # 4.5 Repositories, Combinations and State Presets
 
-[[中文|组合与状态预设-v4.5]] · [[Home]] · [[Stable 4.5.2|Stable-Release-v4.5.2]] · [[Upgrade guide|Upgrade-to-v4.5.2]]
+[[中文|组合与状态预设-v4.5]] · [[Home]] · [[Stable 4.6.0|Stable-Release-v4.6.0]] · [[Upgrade guide|Upgrade-to-v4.6.0]]
 
-Applies to **v4.5.2**. The [[4.0 guide|Combination-and-State-Presets-v4.0]] preserves older behavior; it does not describe current overlay capture or F10 hot apply.
+Applies to **v4.5.2 and v4.6.0**; locations below are for 4.6.0. The [[4.0 guide|Combination-and-State-Presets-v4.0]] preserves older behavior; it does not describe current overlay capture or F10 hot apply.
 
 ## Repositories and Characters
 
 Switch Files, Covers or Presets at the top of Repositories. Selecting a Mod or switching views does not deploy it. Details contains Preview, Shortcuts and State Slots; deployment requires an explicit action.
 
-Character avatars use a folder's `.imm_avatar.*` or `avatar.*` first, then a manual binding, then folder-name matching. Use the avatar button or character context menu to change images, bind, restore the previous image or remove a custom image.
+Character avatars use a folder's `.imm_avatar.*` or `avatar.*` first, then a manual binding, then folder-name matching. Use **Avatar** in the **More** menu above the character list (or the right-click menu) to change images, bind, restore the previous image or remove a custom image.
 
-**Directory-link mode defaults to one Mod per character:** enabling another replaces the other links for that character. Enable the selected character's multi-select option to keep several; repository settings can change the default. Copy mode does not automatically remove other copies for that character. Combination restoration asks before using several members under a single-selection character.
+**Directory-link mode defaults to one Mod per character:** enabling another replaces the other links for that character. Check **Allow several enabled Mods** in the same menu to keep several for that character; repository settings can change the default. Copy mode does not automatically remove other copies for that character. Combination restoration asks before using several members under a single-selection character.
 
 ## Choose a Preset Type
 

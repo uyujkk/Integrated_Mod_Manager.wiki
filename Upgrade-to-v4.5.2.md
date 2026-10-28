@@ -1,5 +1,7 @@
 # Install or Upgrade to v4.5.2
 
+> Historical page for 4.5.2. To install or upgrade now, see [[Upgrade to 4.6.0|Upgrade-to-v4.6.0]].
+
 [[中文|升级到-v4.5.2]] · [[Home]] · [[Features and known issues|Stable-Release-v4.5.2]] · [Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.5.2)
 
 ## New Installation

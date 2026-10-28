@@ -23,7 +23,7 @@ Existing checks guard unknown target folders, namespace conflicts, duplicate dep
 
 ## Upgrade
 
-4.0.0 is a stable release launched through `IntegratedModManager.exe`; it does not include the beta's demo repository. Existing `config.ini`, `beta-shell.json`, profiles, and state-slot formats are retained; see the [upgrade guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/Upgrade-v4.0.en.md). Do not copy simulated-repository test settings into a real game environment.
+4.0.0 is a stable release launched through `IntegratedModManager.exe`; it does not include the beta's demo repository. Existing `config.ini`, `beta-shell.json`, profiles, and state-slot formats are retained; see the [upgrade guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/archive/Upgrade-v4.0.en.md). Do not copy simulated-repository test settings into a real game environment.
 
 ## Parameters and Backup Boundaries
 

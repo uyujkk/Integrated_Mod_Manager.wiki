@@ -1,5 +1,7 @@
 # Stable v4.5.2
 
+> Historical page for 4.5.2. The current release is [[4.6.0|Stable-Release-v4.6.0]].
+
 [[中文|正式版-v4.5.2]] · [[Home]] · [[Install and upgrade|Upgrade-to-v4.5.2]] · [Download v4.5.2](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.5.2)
 
 Released **2026-10-26**. This page summarizes the current 4.5 series. Original notes: [4.5.2](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/releases/v4.5.2.md), [4.5.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/releases/v4.5.1.md), [4.5.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/releases/v4.5.0.md).

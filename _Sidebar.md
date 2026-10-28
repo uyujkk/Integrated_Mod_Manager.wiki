@@ -1,34 +1,36 @@
 **开始 / Start**
 
 - [[Wiki 首页 / Home|Home]]
-- [下载 4.5.2 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.5.2)
-- [[中文：4.5.2 正式版|正式版-v4.5.2]]
-- [[English: Stable 4.5.2|Stable-Release-v4.5.2]]
-- [[升级到 4.5.2|升级到-v4.5.2]]
-- [[Upgrade to 4.5.2|Upgrade-to-v4.5.2]]
+- [下载 4.6.0 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.6.0)
+- [[中文：4.6.0 正式版|正式版-v4.6.0]]
+- [[English: Stable 4.6.0|Stable-Release-v4.6.0]]
+- [[升级到 4.6.0|升级到-v4.6.0]]
+- [[Upgrade to 4.6.0|Upgrade-to-v4.6.0]]
 
-**当前使用文档 / Current Guides**
+**使用手册 / Guides**
 
-- [[4.5 组合与状态预设|组合与状态预设-v4.5]]
-- [[4.5 Combination and State Presets|Combination-and-State-Presets-v4.5]]
-- [快捷键面板与置顶浮窗](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/guides/Mod-Shortcut-Panel.zh-CN.md)
-- [Shortcut Panel and Overlay](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/guides/Mod-Shortcut-Panel.en.md)
-- [内置终末地启动 / Endfield Launch](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/guides/Endfield-Bridge.md)
-- [中文快速手册](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/guides/快速使用手册.md)
-- [English Quick Start](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/guides/Quick-Start.en.md)
-- [中文完整手册](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/guides/用户手册.zh-CN.md)
-- [English User Guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/guides/User-Guide.en.md)
+- [快速上手](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/快速上手.md) · [Quick Start](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Quick-Start.md)
+- [用户手册](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/用户手册.md) · [User Guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/User-Guide.md)
+- [快捷键与浮窗](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/快捷键与浮窗.md) · [Shortcut Panel](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Shortcut-Panel.md)
+- [状态槽位](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/状态槽位.md) · [State Slots](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/State-Slots.md)
+- [组合预设](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/组合预设.md) · [Combination Presets](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Combination-Presets.md)
+- [浏览与下载](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/浏览与下载.md) · [Browse and Download](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Browse-and-Download.md)
+- [终末地启动](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/终末地启动.md) · [Endfield Launch](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Endfield-Launch.md)
+- [[组合与状态预设|组合与状态预设-v4.5]] · [[Combination and State Presets|Combination-and-State-Presets-v4.5]]
 
 **发布记录 / Release Notes**
 
-- [4.5.2 保存、刷新与提速 / Save, Refresh and Speed](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/releases/v4.5.2.md)
-- [4.5.1 浮窗保存 / Overlay Saving](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/releases/v4.5.1.md)
-- [4.5.0 头像、多选与槽位 / Avatars, Multi-select and Slots](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/releases/v4.5.0.md)
-- [4.4.0 快捷键面板 / Shortcut Panel](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/releases/v4.4.0.md)
-- [完整更新日志 / Full Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/releases/CHANGELOG.md)
+- [4.6.0 全部页面重新设计 / Every Page Redesigned](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.6.0.md)
+- [4.5.2 保存、刷新与提速 / Save, Refresh and Speed](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.5.2.md)
+- [4.5.1 浮窗保存 / Overlay Saving](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.5.1.md)
+- [4.5.0 头像、多选与槽位 / Avatars, Multi-select and Slots](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.5.0.md)
+- [4.4.0 快捷键面板 / Shortcut Panel](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.4.0.md)
+- [完整更新日志 / Full Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md)
 
 **历史页面与实验 / Historical Pages and Experiments**
 
+- [[4.5.2 正式版（历史）|正式版-v4.5.2]] · [[Stable 4.5.2 (history)|Stable-Release-v4.5.2]]
+- [[升级到 4.5.2（历史）|升级到-v4.5.2]] · [[Upgrade to 4.5.2 (history)|Upgrade-to-v4.5.2]]
 - [[4.0 正式版（历史）|正式版-v4.0.0]] · [[Stable 4.0 (history)|Stable-Release-v4.0.0]]
 - [[4.0 预设（历史）|组合与状态预设-v4.0]] · [[4.0 Presets (history)|Combination-and-State-Presets-v4.0]]
 - [[升级到 4.0（历史）|升级到-v4.0]] · [[Upgrade to 4.0 (history)|Upgrade-to-v4.0]]
@@ -41,8 +43,9 @@
 **项目 / Project**
 
 - [Source](https://github.com/uyujkk/Integrated_Mod_Manager)
-- [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/v4.5.2/docs)
-- [4.5.2 Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/verification/v4.5.2.md)
-- [Licensing / 许可证](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.5.2/docs/LICENSING.md)
+- [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs)
+- [软件结构 / Software Structure](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/development/Software-Structure.md)
+- [4.6.0 Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/verification/v4.6.0.md)
+- [Licensing / 许可证](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/LICENSING.md)
 - [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
 - [Security](https://github.com/uyujkk/Integrated_Mod_Manager/security/policy)

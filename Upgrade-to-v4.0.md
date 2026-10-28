@@ -1,6 +1,6 @@
 # Upgrade to 4.0.0
 
-[中文](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/Upgrade-v4.0.zh-CN.md) · [Combination and State Presets](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/Combination-Presets.en.md) · [Stable Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.0.0)
+[中文](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/archive/Upgrade-v4.0.zh-CN.md) · [Combination and State Presets](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Combination-Presets.md) · [Stable Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.0.0)
 
 ## New Installation
 

@@ -37,8 +37,8 @@ It does not guarantee preservation or restoration of:
 
 ## Documentation
 
-- [Quick Start](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/Quick-Start.en.md)
-- [Complete User Guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/User-Guide.en.md)
+- [Quick Start](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Quick-Start.md)
+- [Complete User Guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/User-Guide.md)
 - [v3.9.0 Release Report](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/%E6%9B%B4%E6%96%B0%E6%8A%A5%E5%91%8A.md)
 - [Full Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md)
 - [[Experiment Archive|Experiment-Archive-Index]]
