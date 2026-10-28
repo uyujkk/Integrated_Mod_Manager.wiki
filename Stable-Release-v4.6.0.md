@@ -4,6 +4,8 @@
 
 Released **2026-10-27**. 4.6 redesigns every page; deployment, presets, state slots and the overlay work as in 4.5. Original notes: [4.6.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.6.0.md). For the 4.5 series see [[Stable 4.5.2|Stable-Release-v4.5.2]].
 
+![Repository page in 4.6](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/repository-v4.6.png)
+
 ## Navigation
 
 - The navigation collapses to an icon rail with **Collapse**, and the choice is saved.
@@ -31,7 +33,6 @@ Released **2026-10-27**. 4.6 redesigns every page; deployment, presets, state sl
 
 - The pages were checked in the Chinese UI with the light theme on demo data. Some pages in English or the dark theme, and the stacked Updates layout below 900 px, have not each been checked.
 - Real-game F10 before saving, real exported variant files and the occasional online-details crash [#15](https://github.com/uyujkk/Integrated_Mod_Manager/issues/15) are unchanged from 4.5.2.
-- Screenshots on this wiki and in the guides still show the 4.5 interface.
 
 1470 tests pass with 0 failures and 0 skips and all coverage gates; Release builds have 0 warnings. The 4.5.2 public package's own updater upgraded an isolated copy to 4.6.0, kept its data, and the rollback copy matched. [Verification record](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/verification/v4.6.0.md) · [CI for the release commit](https://github.com/uyujkk/Integrated_Mod_Manager/actions/runs/40615229564)
 

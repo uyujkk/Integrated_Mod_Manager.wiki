@@ -38,12 +38,19 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 
 ## 界面 / Interface
 
-下面的截图来自 4.5，4.6 的布局已经改变；截图使用隔离演示仓库、占位角色与演示 Mod，不代表实机游戏验证。These screenshots are from 4.5; the 4.6 layout differs. They use an isolated demo repository with placeholder characters and Mods and are not real-game validation.
+截图来自 4.6.0 发布包的隔离副本和模拟演示仓库（占位角色、生成的头像与预览图、演示 Mod），不代表实机游戏验证。Screenshots come from an isolated copy of the 4.6.0 package with a synthetic demo repository (placeholder characters, generated avatars and previews, demonstration Mods); they are not real-game validation.
 
-![角色头像与多 Mod / Character avatars and multiple Mods](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/v4.5.2/docs/assets/screenshots/repository-avatars-v4.5.png)
+![仓库页 / Repository page](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/repository-v4.6.png)
 
-<img src="https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/v4.5.2/docs/assets/screenshots/state-slots-v4.5.png" width="430" alt="单 Mod 状态槽位 / Single-Mod state slots">
-<img src="https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/v4.5.2/docs/assets/screenshots/shortcut-overlay-v4.5.png" width="290" alt="置顶浮窗 / Always-on-top overlay">
+![仪表板 / Dashboard](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/dashboard-v4.6.png)
+
+<img src="https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/command-palette-v4.6.png" width="520" alt="命令面板 / Command palette">
+<img src="https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/state-slots-v4.6.png" width="240" alt="单 Mod 状态槽位 / Single-Mod state slots">
+<img src="https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/shortcut-overlay-v4.5.png" width="240" alt="置顶浮窗 / Always-on-top overlay">
+
+![快捷键页 / Shortcuts page](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/shortcut-panel-v4.6.png)
+
+![更新页 / Updates page](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/updates-v4.6.png)
 
 ## 功能与验证范围 / Features and Verification Limits
 
