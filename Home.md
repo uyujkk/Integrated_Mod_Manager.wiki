@@ -1,6 +1,6 @@
 # Integrated Mod Manager Wiki
 
-当前正式版 / Current stable: **[v4.6.0](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.6.0)** · 2026-10-27
+当前正式版 / Current stable: **[v4.6.1](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.6.1)** · 2026-10-29
 
 用于 Windows 的 Mod 仓库、部署、浏览下载与预设管理工具。完整解压并保留 `WinUI3` 目录，使用根目录 `IntegratedModManager.exe` 启动。需要 Windows 10 1809 或更高版本、x64 和 .NET 8 x64 运行时。
 
@@ -19,7 +19,7 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 | 在线浏览与下载 / Browse and download | [浏览与下载](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/浏览与下载.md) | [Browse and Download](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Browse-and-Download.md) |
 | 内置终末地启动 / Integrated Endfield launch | [终末地启动](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/终末地启动.md) | [Endfield Launch](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Endfield-Launch.md) |
 
-[下载 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.6.0) · [软件结构 / Software structure](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/development/Software-Structure.md)
+[下载 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.6.1) · [软件结构 / Software structure](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/development/Software-Structure.md)
 
 ## 4.6 更新 / What's New in 4.6
 
@@ -28,13 +28,15 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 - **在线、快捷键与设置**：卡片统一样式，详情在抽屉中打开；按键以键帽样式显示，功能分成可折叠模块；设置两栏总览，主题可跟随系统。
 - **更新页**：铺满窗口；已追踪 Mod 和下载历史改为可筛选、可搜索的紧凑列表。
 - 本地预览版不再关闭软件更新检查；从预览版换回正式版见[[升级到 4.6.0|升级到-v4.6.0]]。
+- **4.6.1**：新 Mod 自动建“默认”槽位；浮窗保存时加载器没有新写入，可以选择读取现有文件；修复一批排版和显示问题；设置页新增反馈 QQ 群。
 - **Every page redesigned:** a collapsible navigation, a `Ctrl+K` command palette over pages, characters and Mods, and download progress at the foot of the navigation.
 - **Mod repository:** rows with thumbnails, tags, key counts, size and deploy state, state filters, an editable details table, and setup steps for a new repository.
 - **Online, shortcuts and settings:** one card style with a details drawer; key-cap bindings with collapsible modules; a two-column settings overview with a follow-Windows theme.
 - **Updates page:** fills the window; tracked Mods and download history are compact lists with filters and search.
 - Local preview builds no longer turn off app update checks; to move back from one, see [[Upgrade to 4.6.0|Upgrade-to-v4.6.0]].
+- **4.6.1:** new Mods get a "Default" slot; when the loader writes nothing new, the overlay lets you save from the existing file; layout and display fixes; Settings lists the feedback QQ group.
 
-详细变化 / Details: [4.6.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.6.0.md) · [4.5.2](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.5.2.md) · [4.5.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.5.1.md) · [4.5.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.5.0.md)
+详细变化 / Details: [4.6.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.1/docs/releases/v4.6.1.md) · [4.6.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.6.0.md) · [4.5.2](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.5.2.md) · [4.5.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.5.1.md) · [4.5.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.5.0.md)
 
 ## 界面 / Interface
 
@@ -86,6 +88,13 @@ These pages preserve their original behavior and findings. Statements such as �
 - [[实验归档索引|实验归档索引]] · [[Experiment Archive|Experiment-Archive-Index]]
 - [[跨 Mod 状态实验|跨-Mod-状态实验]] · [[Experiment Findings|Cross-Mod-State-Experiments]]
 - [[v3.8.1–v3.8.2 开发记录|v3.8.1-到-v3.8.2-实验开发记录]] · [[Development Notes|v3.8.1-to-v3.8.2-Experiment-Development-Notes]]
+
+## 反馈与交流 / Feedback and Chat
+
+- 问题反馈：[GitHub Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)，或软件“设置 → 诊断与问题报告”。
+- QQ 群 **1041384622**：反馈问题、交流使用心得；也欢迎明日方舟和明日方舟：终末地玩家来聊游戏日常，一起参加音律联觉等线下活动。
+- Report problems on [GitHub Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues) or from Settings → Diagnostics and Issue Report in the app.
+- QQ group **1041384622**: report problems and share tips; Arknights and Arknights: Endfield players are welcome too, for everyday game chat and joining offline events such as Ambience Synesthesia.
 
 ## 项目入口 / Project
 

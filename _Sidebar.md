@@ -1,7 +1,7 @@
 **开始 / Start**
 
 - [[Wiki 首页 / Home|Home]]
-- [下载 4.6.0 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.6.0)
+- [下载 4.6.1 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.6.1)
 - [[中文：4.6.0 正式版|正式版-v4.6.0]]
 - [[English: Stable 4.6.0|Stable-Release-v4.6.0]]
 - [[升级到 4.6.0|升级到-v4.6.0]]
@@ -20,6 +20,7 @@
 
 **发布记录 / Release Notes**
 
+- [4.6.1 默认槽位、浮窗保存与排版修复 / Default Slots, Overlay Saves and Layout Fixes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.1/docs/releases/v4.6.1.md)
 - [4.6.0 全部页面重新设计 / Every Page Redesigned](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.6.0.md)
 - [4.5.2 保存、刷新与提速 / Save, Refresh and Speed](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.5.2.md)
 - [4.5.1 浮窗保存 / Overlay Saving](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/releases/v4.5.1.md)
@@ -45,7 +46,8 @@
 - [Source](https://github.com/uyujkk/Integrated_Mod_Manager)
 - [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs)
 - [软件结构 / Software Structure](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/development/Software-Structure.md)
-- [4.6.0 Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/verification/v4.6.0.md)
+- [4.6.1 Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.1/docs/verification/v4.6.1.md)
 - [Licensing / 许可证](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/LICENSING.md)
 - [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
+- 反馈 QQ 群 / QQ group: 1041384622
 - [Security](https://github.com/uyujkk/Integrated_Mod_Manager/security/policy)

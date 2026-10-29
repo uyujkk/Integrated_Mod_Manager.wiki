@@ -1,5 +1,7 @@
 # Install or Upgrade to v4.6.0
 
+> The same steps apply to 4.6.1; use `Integrated_Mod_Manager-v4.6.1.zip` and its checksum.
+
 [[中文|升级到-v4.6.0]] · [[Home]] · [[Features and known issues|Stable-Release-v4.6.0]] · [Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.6.0)
 
 ## New Installation
