@@ -93,8 +93,10 @@ These pages preserve their original behavior and findings. Statements such as �
 
 - 问题反馈：[GitHub Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)，或软件“设置 → 诊断与问题报告”。
 - QQ 群 **1041384622**：反馈问题、交流使用心得；也欢迎明日方舟和明日方舟：终末地玩家来聊游戏日常，一起参加音律联觉等线下活动。
+- [Discord](https://discord.gg/G9nszEQgrV)：反馈问题、交流使用心得。
 - Report problems on [GitHub Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues) or from Settings → Diagnostics and Issue Report in the app.
 - QQ group **1041384622**: report problems and share tips; Arknights and Arknights: Endfield players are welcome too, for everyday game chat and joining offline events such as Ambience Synesthesia.
+- [Discord](https://discord.gg/G9nszEQgrV): report problems and share tips.
 
 ## 项目入口 / Project
 
