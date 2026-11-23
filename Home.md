@@ -1,6 +1,6 @@
 # Integrated Mod Manager Wiki
 
-当前正式版 / Current stable: **[v4.8.2](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.8.2)**
+当前正式版 / Current stable: **[v4.8.3](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.8.3)**
 
 用于 Windows 的 Mod 仓库、部署、浏览下载与预设管理工具。完整解压并保留 `WinUI3` 目录，使用根目录 `IntegratedModManager.exe` 启动。需要 Windows 10 1809 或更高版本、x64 和 .NET 8 x64 运行时。
 
@@ -10,28 +10,31 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 
 | 内容 / Topic | 中文 | English |
 | --- | --- | --- |
-| 当前版本、安装升级与已知问题 / Release, install, upgrade and known issues | [4.8.2 正式版](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/正式版-v4.8.2) | [Stable 4.8.2](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Stable-Release-v4.8.2) |
+| 当前版本、安装升级与已知问题 / Release, install, upgrade and known issues | [4.8.3 正式版](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/正式版-v4.8.3) | [Stable 4.8.3](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Stable-Release-v4.8.3) |
 | 快速上手 / Quick start | [快速上手](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/快速上手.md) | [Quick Start](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Quick-Start.md) |
 | 完整说明 / Full guide | [用户手册](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/用户手册.md) | [User Guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/User-Guide.md) |
 | 仓库、组合与单 Mod 状态 / Repository, combinations and single-Mod state | [组合与状态预设](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/组合与状态预设-v4.5) · [状态槽位](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/状态槽位.md) · [组合预设](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/组合预设.md) | [Combination and State Presets](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Combination-and-State-Presets-v4.5) · [State Slots](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/State-Slots.md) · [Combination Presets](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Combination-Presets.md) |
 | 快捷键、浮窗与角色跟随 / Shortcuts, overlay and character following | [快捷键与浮窗](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/快捷键与浮窗.md) | [Shortcut Panel and Overlay](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Shortcut-Panel.md) |
 | 在线浏览与下载 / Browse and download | [浏览与下载](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/浏览与下载.md) | [Browse and Download](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Browse-and-Download.md) |
+| 开发者工具（单独下载）/ Developer Tools (separate download) | [开发者工具](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Developer-Tools#中文) | [Developer Tools](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Developer-Tools#english) |
 | 内置终末地启动 / Integrated Endfield launch | [终末地启动](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/终末地启动.md) | [Endfield Launch](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Endfield-Launch.md) |
 
-[下载 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.8.2) · [软件结构 / Software structure](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/development/Software-Structure.md)
+[下载 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.8.3) · [软件结构 / Software structure](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/development/Software-Structure.md)
 
 ## 4.8 更新 / What's New in 4.8
 
+- **4.8.3**：启动更快：Mod 工作区和在线页改为第一次打开时才创建，停在其他页时启动快约 130 毫秒，第一次打开 Mod 工作区多等约 80 毫秒。开发者工具改为单独下载，可从设置或命令面板打开。主窗口拆成独立的部分，界面测试从 79 个增加到 121 个。
 - **4.8.2**：游戏内浮窗重新设计：带状态圆点的标题栏，在浮窗里选择目标窗口和开关发送，键帽式按键，高度跟随内容、可调大小、按显示器记住位置并贴边，⋯ 菜单，跟随应用主题。在线页 Mod 详情的爱心按钮可在管理器里打开 GameBanana 页面点赞，设置里可清除这份登录。设置页分组不再跳动，“新功能”和更新说明新增 Discord 按钮，切页更快。
 - **4.8.1**：在线页按 GameBanana 分类浏览，跨页按点赞、下载量和更新时间排序；修复在线页重复加载和拖拽最大化黑屏。
 - **4.8.0**：全部页面重新设计（导航栏和标题栏搜索、卡片式仪表盘与设置、带命令栏的 Mod 工作区、带抽屉的在线页、三个视图的更新页、一列卡片的快捷键页、更清楚的对话框），并修复五处可能误删文件或留下失效链接的问题。
 - **4.7**：预设图片与图片切换、浮窗外观、鼠标穿透和自动对比度、不含 Mod 文件的方案分享、首次安装选择语言和游戏、每个 Mod 的“默认”槽位、批量操作；4.7.1–4.7.3 带来 .NET 8 更新器、更稳定的在线角色列表和俄语界面。
+- **4.8.3:** faster startup: the Mod workspace and the Online page are created the first time you open them, so starting on another page is about 130 ms faster, and the first visit to the Mod workspace takes about 80 ms longer. The Developer Tools are a separate download, opened from Settings or the command palette. The main window was split into its own parts, and UI tests grew from 79 to 121.
 - **4.8.2:** a redesigned in-game overlay: a title bar with a status dot, the target window and a send switch in the overlay, key caps, a height that follows the content, resizing, a place remembered per display with edge snapping, a ⋯ menu, and the app's theme. The heart button in a Mod's details opens its GameBanana page inside the manager to like it, and Settings can clear that sign-in. Settings groups stay put, What's New and the release notes have a Discord button, and pages switch faster.
 - **4.8.1:** GameBanana categories on the Online page, sorting across pages by likes, downloads and last updated, and fixes for an Online reload loop and a black area after drag-to-maximize.
 - **4.8.0:** every page redesigned (navigation pane with title-bar search, card-based Dashboard and Settings, a Mod workspace with a command bar, an Online page with a drawer, Updates in three views, Shortcuts as one column of cards, clearer dialogs), and five fixes for problems that could delete the wrong files or leave broken links.
 - **4.7:** preset pictures and switching by picture, overlay looks, click-through and automatic contrast, sharing a preset without Mod files, a language and game choice on first install, a Default slot for every Mod, and batch actions; 4.7.1–4.7.3 added a .NET 8 updater, more reliable online character lists and a Russian interface.
 
-详细变化 / Details: [4.8.2](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.2/docs/releases/v4.8.2.md) · [4.8.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.1/docs/releases/v4.8.1.md) · [4.8.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.8.0.md) · [4.7.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.7.0.md) · [完整更新日志 / Full changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md)
+详细变化 / Details: [4.8.3](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.3/docs/releases/v4.8.3.md) · [4.8.2](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.2/docs/releases/v4.8.2.md) · [4.8.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.1/docs/releases/v4.8.1.md) · [4.8.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.8.0.md) · [4.7.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.7.0.md) · [完整更新日志 / Full changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md)
 
 ## 界面 / Interface
 
@@ -78,6 +81,7 @@ Third-party Mods and loaders may lead to account penalties. File or simulated te
 
 These pages preserve their original behavior and findings. Statements such as “does not send F10” describe older releases. Use the 4.8 guides above for current operation.
 
+- [[4.8.2 正式版|正式版-v4.8.2]] · [[Stable 4.8.2|Stable-Release-v4.8.2]]
 - [[4.6.0 正式版|正式版-v4.6.0]] · [[Stable 4.6.0|Stable-Release-v4.6.0]] · [[升级到 4.6.0|升级到-v4.6.0]] · [[Upgrade to 4.6.0|Upgrade-to-v4.6.0]]
 - [[4.5.2 正式版|正式版-v4.5.2]] · [[Stable 4.5.2|Stable-Release-v4.5.2]] · [[升级到 4.5.2|升级到-v4.5.2]] · [[Upgrade to 4.5.2|Upgrade-to-v4.5.2]]
 - [[4.0 正式版|正式版-v4.0.0]] · [[Stable 4.0|Stable-Release-v4.0.0]]
@@ -99,6 +103,6 @@ These pages preserve their original behavior and findings. Statements such as �
 
 ## 项目入口 / Project
 
-[Source](https://github.com/uyujkk/Integrated_Mod_Manager) · [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs) · [Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md) · [Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.2/docs/verification/v4.8.2.md) · [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
+[Source](https://github.com/uyujkk/Integrated_Mod_Manager) · [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs) · [Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md) · [Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.3/docs/verification/v4.8.3.md) · [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
 
-维护者 / Maintainer: uyujkk。感谢 / Thanks to [CaramelizedCUDA](https://github.com/CaramelizedCUDA) for the retained Bandizip fallback ([PR #4](https://github.com/uyujkk/Integrated_Mod_Manager/pull/4)). Developer Tools remains a separate 3.9.5 application.
+维护者 / Maintainer: uyujkk。感谢 / Thanks to [CaramelizedCUDA](https://github.com/CaramelizedCUDA) for the retained Bandizip fallback ([PR #4](https://github.com/uyujkk/Integrated_Mod_Manager/pull/4)). Developer Tools are a separate download with the app's version; see [[Developer Tools|Developer-Tools]].

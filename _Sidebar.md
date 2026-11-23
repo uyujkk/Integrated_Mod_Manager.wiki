@@ -1,9 +1,10 @@
 **开始 / Start**
 
 - [[Wiki 首页 / Home|Home]]
-- [下载 4.8.2 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.8.2)
-- [[中文：4.8.2 正式版|正式版-v4.8.2]]
-- [[English: Stable 4.8.2|Stable-Release-v4.8.2]]
+- [下载 4.8.3 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.8.3)
+- [[中文：4.8.3 正式版|正式版-v4.8.3]]
+- [[English: Stable 4.8.3|Stable-Release-v4.8.3]]
+- [[开发者工具 / Developer Tools|Developer-Tools]]
 
 **使用手册 / Guides**
 
@@ -18,6 +19,7 @@
 
 **发布记录 / Release Notes**
 
+- [4.8.3 启动更快与开发者工具单独下载 / Faster Startup and Separate Developer Tools](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.3/docs/releases/v4.8.3.md)
 - [4.8.2 浮窗重新设计和在线点赞 / Overlay Redesign and Online Likes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.2/docs/releases/v4.8.2.md)
 - [4.8.1 在线分类和窗口修复 / Online Categories and Window Fixes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.1/docs/releases/v4.8.1.md)
 - [4.8.0 新界面与数据安全修复 / Redesigned Interface and Data Safety Fixes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.8.0.md)
@@ -32,6 +34,7 @@
 
 **历史页面与实验 / Historical Pages and Experiments**
 
+- [[4.8.2 正式版（历史）|正式版-v4.8.2]] · [[Stable 4.8.2 (history)|Stable-Release-v4.8.2]]
 - [[4.6.0 正式版（历史）|正式版-v4.6.0]] · [[Stable 4.6.0 (history)|Stable-Release-v4.6.0]]
 - [[升级到 4.6.0（历史）|升级到-v4.6.0]] · [[Upgrade to 4.6.0 (history)|Upgrade-to-v4.6.0]]
 - [[4.5.2 正式版（历史）|正式版-v4.5.2]] · [[Stable 4.5.2 (history)|Stable-Release-v4.5.2]]
@@ -50,8 +53,8 @@
 - [Source](https://github.com/uyujkk/Integrated_Mod_Manager)
 - [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs)
 - [软件结构 / Software Structure](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/development/Software-Structure.md)
-- [4.8.2 Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.2/docs/verification/v4.8.2.md)
-- [Licensing / 许可证](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.2/docs/LICENSING.md)
+- [4.8.3 Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.3/docs/verification/v4.8.3.md)
+- [Licensing / 许可证](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.3/docs/LICENSING.md)
 - [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
 - 反馈 QQ 群 / QQ group: 1041384622
 - [Discord](https://discord.gg/G9nszEQgrV)
