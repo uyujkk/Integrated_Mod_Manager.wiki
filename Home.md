@@ -110,3 +110,4 @@ These pages preserve their original behavior and findings. Statements such as �
 [Source](https://github.com/uyujkk/Integrated_Mod_Manager) · [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs) · [Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md) · [Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.4/docs/verification/v4.8.4.md) · [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
 
 维护者 / Maintainer: uyujkk。感谢 / Thanks to [CaramelizedCUDA](https://github.com/CaramelizedCUDA) for the retained Bandizip fallback ([PR #4](https://github.com/uyujkk/Integrated_Mod_Manager/pull/4)). Developer Tools are a separate download with the app's version; see [[Developer Tools|Developer-Tools]].
+
