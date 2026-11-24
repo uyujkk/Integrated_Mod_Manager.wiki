@@ -2,7 +2,9 @@
 
 [[中文|正式版-v4.8.3]] · [[Home]] · [Download v4.8.3](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.8.3)
 
-4.8.3 is the current release of the 4.8 series. It follows 4.8.2; for the rest of the 4.8 series, see [[Stable 4.8.2|Stable-Release-v4.8.2]]. Original notes: [4.8.3](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.3/docs/releases/v4.8.3.md).
+> History: the current release is [[4.8.4|Stable-Release-v4.8.4]].
+
+4.8.3 was the current release of the 4.8 series when this page was written. It follows 4.8.2; for the rest of the 4.8 series, see [[Stable 4.8.2|Stable-Release-v4.8.2]]. Original notes: [4.8.3](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.3/docs/releases/v4.8.3.md).
 
 ## What's new
 
