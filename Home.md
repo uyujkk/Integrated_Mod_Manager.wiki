@@ -44,21 +44,24 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 
 ## 界面 / Interface
 
-截图来自 4.8 构建的独立副本和仓库自带的模拟测试数据（示例角色和测试 Mod、离线样例模式的在线页、合成的状态槽位），不代表实机游戏验证。Screenshots come from an isolated copy of a 4.8 build with the repository's synthetic test data (a sample character and test Mods, the Online page in its offline sample mode, synthetic state slots); they are not real-game validation.
+截图来自 4.8.6 构建的独立副本和仓库自带的模拟测试数据（示例角色和测试 Mod、示例的状态槽位和组合预设、离线样例模式的在线页），不代表实机游戏验证。Screenshots come from an isolated copy of the 4.8.6 build with the repository's synthetic test data (a sample character and test Mods, sample state slots and combination presets, the Online page in its offline sample mode); they are not real-game validation.
 
-![Mod 工作区 / Mod workspace](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/repository-v4.8.png)
+![仪表板与上手清单 / Dashboard with First steps](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/dashboard-v4.8.6.png)
 
-![仪表盘 / Dashboard](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/dashboard-v4.8.png)
+![Mod 工作区 / Mod workspace](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/repository-v4.8.6.png)
 
-![4.8.4 在线页 / The 4.8.4 Online page](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/online-v4.8.4.png)
+![功能搜索 / Feature search](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/feature-search-v4.8.6.png)
 
-![4.8.6 功能搜索 / The 4.8.6 feature search](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/feature-search-v4.8.6.png)
+![在线页与详情 / Online page with details](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/online-details-v4.8.6.png)
 
-<img src="https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/shortcut-overlay-v4.8.png" width="260" alt="4.8.2 置顶浮窗 / The 4.8.2 overlay">
+<img src="https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/state-slots-v4.8.6.png" width="240" alt="状态槽位 / State slots">
+<img src="https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/shortcut-overlay-v4.8.6.png" width="260" alt="置顶浮窗 / Overlay">
 
-![快捷键页 / Shortcuts page](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/shortcut-panel-v4.8.png)
+![组合预设 / Combination presets](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/combination-presets-v4.8.6.png)
 
-![更新页 / Updates page](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/updates-v4.8.png)
+![快捷键页 / Shortcuts page](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/shortcut-panel-v4.8.6.png)
+
+![更新页 / Updates page](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/updates-v4.8.6.png)
 
 ## 功能与验证范围 / Features and Verification Limits
 
