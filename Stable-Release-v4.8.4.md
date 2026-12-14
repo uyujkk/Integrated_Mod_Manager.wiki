@@ -2,7 +2,7 @@
 
 [[中文|正式版-v4.8.4]] · [[Home]] · [Download v4.8.4](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.8.4)
 
-> History: the current release is [[4.8.9|Stable-Release-v4.8.9]].
+> History: the current release is [[4.9.0|Stable-Release-v4.9.0]].
 
 4.8.4 was the current release of the 4.8 series when this page was written. It follows 4.8.3 and changes only the Online page; for the rest of the 4.8 series, see [[Stable 4.8.3|Stable-Release-v4.8.3]]. Original notes: [4.8.4](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.4/docs/releases/v4.8.4.md).
 

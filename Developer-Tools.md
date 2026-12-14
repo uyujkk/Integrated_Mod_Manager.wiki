@@ -1,6 +1,6 @@
 # 开发者工具 / Developer Tools
 
-[[Home]] · [下载 / Download v4.8.9](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.8.9) · [完整说明 / Full README](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/tools/DeveloperTools/README.md)
+[[Home]] · [下载 / Download v4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.9.0) · [完整说明 / Full README](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/tools/DeveloperTools/README.md)
 
 ## 中文
 
