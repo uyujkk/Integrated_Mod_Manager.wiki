@@ -14,16 +14,60 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 | 快速上手 / Quick start | [快速上手](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/快速上手.md) | [Quick Start](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Quick-Start.md) |
 | 完整说明 / Full guide | [用户手册](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/用户手册.md) | [User Guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/User-Guide.md) |
 | 仓库、组合与单 Mod 状态 / Repository, combinations and single-Mod state | [组合与状态预设](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/组合与状态预设-v4.5) · [状态槽位](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/状态槽位.md) · [组合预设](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/组合预设.md) | [Combination and State Presets](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Combination-and-State-Presets-v4.5) · [State Slots](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/State-Slots.md) · [Combination Presets](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Combination-Presets.md) |
-| 快捷键、浮窗与角色跟随 / Shortcuts, overlay and character following | [快捷键与浮窗](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/快捷键与浮窗.md) | [Shortcut Panel and Overlay](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Shortcut-Panel.md) |
+| 快捷键、浮窗与角色识别 / Shortcuts, overlay and character recognition | [快捷键与浮窗](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/快捷键与浮窗.md) | [Shortcut Panel and Overlay](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Shortcut-Panel.md) |
 | 在线浏览与下载 / Browse and download | [浏览与下载](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/浏览与下载.md) | [Browse and Download](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Browse-and-Download.md) |
 | 开发者工具（单独下载）/ Developer Tools (separate download) | [开发者工具](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Developer-Tools#中文) | [Developer Tools](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Developer-Tools#english) |
 | 内置终末地启动 / Integrated Endfield launch | [终末地启动](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/终末地启动.md) | [Endfield Launch](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Endfield-Launch.md) |
 
 [下载 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.9.0) · [软件结构 / Software structure](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/development/Software-Structure.md)
 
-## 4.9 与 4.8 更新 / What's New in 4.9 and 4.8
+## 4.9 新增 / What's New in 4.9
 
-- **4.9.0**：浮窗可以识别当前角色并切换到它的 Mod：打开“自动识别角色”，框选游戏显示角色的区域，用“记住当前角色”保存参考图，或者让 Windows 自带的文字识别读出角色名（新功能，尚未在真实游戏中核对）。显示图片时浮窗加宽，槽位卡片为 150×200，新截的预设图片为 1280 像素。浮窗第一次打开时有导览；功能搜索标注核心和常用功能，并有“收起”按钮。Mod 预览图不再误用贴图，从在线页安装的 Mod 最多保存 8 张 GameBanana 展示图，没有预览图的本地 Mod 可以下载，多张预览图可以左右切换并“设为封面”。已追踪的 Mod 每次最多 25 个一起检查更新。分类文件夹不再妨碍自动创建角色文件夹，新压缩包最多去掉 4 层只有一个文件夹的包装。
+- **角色识别（新功能，尚未在真实游戏中核对）**：在浮窗里打开“自动识别角色”，框选游戏显示角色的区域。用“记住当前角色”保存参考图，或者让 Windows 自带的文字识别读出角色名，浮窗就会切换到这个角色的 Mod。
+- **浮窗**：显示图片时加宽，槽位卡片为 150×200，新截的预设图片为 1280 像素。第一次打开时有导览，标出核心和常用部分。
+- **功能搜索**：磁贴和结果标注核心和常用功能，搜索框旁边有“收起”按钮。
+- **Mod 预览图**：不再误用贴图；从在线页安装的 Mod 最多保存 8 张 GameBanana 展示图，没有预览图的本地 Mod 可以下载，多张预览图可以左右切换并“设为封面”。
+- **更新和文件夹**：已追踪的 Mod 每次最多 25 个一起检查更新；分类文件夹不再妨碍自动创建角色文件夹，新压缩包最多去掉 4 层只有一个文件夹的包装。
+
+- **Character recognition (new, not yet checked in a real game):** turn on **Recognise character** in the overlay and choose a region where the game shows the character. Use **Remember character** to save a reference picture, or let Windows' own text recognition read the name; the overlay then switches to that character's Mod.
+- **Overlay:** with pictures on, it widens and shows 150×200 slot cards, and new preset pictures are saved at 1280 pixels. The first open shows a tour that marks core and common parts.
+- **Feature search:** tiles and results mark core and common features, and a **Close** button sits beside the search box.
+- **Mod previews:** texture maps are no longer taken for previews; a Mod installed from the Online page keeps up to 8 GameBanana screenshots, a local Mod without a preview can fetch them, and several previews can be browsed with **Set as cover**.
+- **Updates and folders:** tracked Mods are checked for updates 25 at a time; category folders no longer stop character folders from being created automatically, and up to 4 levels of single-folder wrapping are removed from new archives.
+
+[4.9.0 发布说明 / Release notes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.9.0.md) · [验证范围 / Verification scope](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v4.9.0.md)
+
+## 版本历史 / Version History
+
+| 版本 / Version | 主要内容 | Highlights | 说明 / Notes |
+| --- | --- | --- | --- |
+| **4.9.0** | 浮窗角色识别（新功能）、更大的浮窗图片和导览、更好的 Mod 预览图、批量检查更新 | Character recognition in the overlay (new), larger overlay pictures and a tour, better Mod previews, batched update checks | [4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.9.0.md) |
+| **4.8.11** | 在线页更流畅、Mod 详情不等翻译、下载时仓库页可用、不再误报 3DMigoto 冲突、终末地 Mod 兼容性检查 | Smoother Online page, Mod details without waiting for translation, Repositories usable during downloads, no false 3DMigoto conflicts, Endfield Mod compatibility check | [4.8.11](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.11.md) |
+| **4.8.10** | 网络代理设置（系统代理、自己填写或不用代理）和连接测试 | Network proxy setting (system, your own or none) with a connection test | [4.8.10](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.10.md) |
+| **4.8.9** | 修复在线页按更新时间排序、绝区零角色列表恢复完整、补上小刻和米米诺、角色 A–Z 排序 | Online sort by update time fixed, complete Zenless Zone Zero character list, Kay and Mimino, A–Z character sort | [4.8.9](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.9.md) |
+| **4.8.8** | 按用户安装的 exe 安装版、更小的 ZIP、柔和的边缘和简短的切换动画 | Per-user exe installer, smaller ZIP, soft edges and short page transitions | [4.8.8](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.8.md) |
+| **4.8.7** | 功能搜索改用 Windows 11 磁贴，从左下角弹出 | Windows 11 tiles in the feature search, opening from the bottom-left | [4.8.7](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.7.md) |
+| **4.8.6** | 功能更好找：右键操作有了按钮、能列出全部功能的搜索、上手清单 | Easier-to-find features: buttons for right-click actions, a search over every feature, First steps | [4.8.6](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.6.md) |
+| **4.8.5** | 用目录联接部署的 Mod 可以正常关闭 | Mods deployed with directory junctions can be turned off again | [4.8.5](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.5.md) |
+| **4.8.4** | 在线页筛选标签、更清楚的按钮和分类 | Online filter chips, clearer buttons and categories | [4.8.4](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.4.md) |
+| **4.8.3** | 启动更快，开发者工具单独下载 | Faster startup, Developer Tools as a separate download | [4.8.3](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.3.md) |
+| **4.8.2** | 浮窗重新设计、在 GameBanana 上点赞、切页更快 | Redesigned overlay, liking Mods on GameBanana, faster page switching | [4.8.2](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.2.md) |
+| **4.8.1** | GameBanana 分类浏览、跨页排序 | GameBanana categories, sorting across pages | [4.8.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.1.md) |
+| **4.8.0** | 全部页面重新设计、五处数据安全修复 | Every page redesigned, five data-safety fixes | [4.8.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.0.md) |
+| **4.7** | 预设图片、浮窗外观、方案分享、其他游戏、“默认”槽位；4.7.1–4.7.3：.NET 8 更新器、更稳定的角色列表、俄语界面 | Preset pictures, overlay looks, sharing presets, other games, Default slots; 4.7.1–4.7.3: .NET 8 updater, sturdier character lists, Russian interface | [4.7.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.7.0.md) · [4.7.3](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.7.3.md) |
+| **4.6** | 全部页面重新设计、Ctrl+K 命令面板；4.6.1：新 Mod 自动有“默认”槽位 | Every page redesigned, Ctrl+K command palette; 4.6.1: Default slots for new Mods | [4.6.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.6.1.md) · [4.6.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.6.0.md) |
+| **4.5** | 角色头像、一个角色启用多个 Mod、单 Mod 状态槽位、F10 热应用 | Character avatars, several Mods per character, single-Mod state slots, F10 hot apply | [4.5.2](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.5.2.md) · [4.5.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.5.0.md) |
+| **4.4** | Mod 快捷键面板与置顶浮窗、跟随出场角色、更新器支持超长路径 | Mod shortcut panel and overlay, following the active character, long-path updates | [4.4.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.4.0.md) |
+| **4.3** | 内置终末地启动、INI 冲突提示、Mod 更新提醒 | Integrated Endfield launch, INI conflict warnings, Mod update notifications | [4.3.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.3.1.md) |
+| **4.2** | 下载任务中心、作者收藏、批量标签与保存筛选 | Download task center, saved authors, batch tags and saved filters | [4.2.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.2.0.md) |
+| **4.1** | 组合包导出与安装、仓库扫描提速 | Portable combination bundles, faster repository scanning | [4.1.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.1.0.md) |
+| **3.9** | 界面重构、由 [CaramelizedCUDA](https://github.com/CaramelizedCUDA) 贡献的 Bandizip 备用解压（[PR #4](https://github.com/uyujkk/Integrated_Mod_Manager/pull/4)）、独立开发者工具 | Redesigned interface, Bandizip fallback by [CaramelizedCUDA](https://github.com/CaramelizedCUDA) ([PR #4](https://github.com/uyujkk/Integrated_Mod_Manager/pull/4)), standalone Developer Tools | [3.9.5](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v3.9.5.md) |
+
+完整历史 / Full history: [更新日志 / Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md)
+
+<details>
+<summary>4.7–4.8.11 每个版本的说明 / What each 4.7–4.8.11 release changed</summary>
+
 - **4.8.11**：在线页更流畅：请求使用压缩，连接 10 秒连不上就放弃，图片同时最多下载 6 张且详情大图优先，最近显示过的图片留在内存里，压缩包下载 45 秒收不到数据就结束而不是一直卡住。Mod 详情先显示原文，译文随后替换；翻译服务连不上时，第一次失败就停止翻译剩下的内容。后台下载在线 Mod 时，仓库页仍能正常使用，下载完成不会跳到它的角色，角色列表停在原来的位置。同时启用多个含有 `merged.ini` 这类通用文件名的 3DMigoto Mod，不再要求确认冲突。终末地仓库的“检查终末地 Mod 兼容性”列出需要更新 EFMI 或 XXMI DLL、使用旧匹配写法或缺少 RabbitFX 的 Mod，不修改任何文件。
 - **4.8.10**：“设置 › 网络”决定软件怎样联网：“使用系统代理”（默认，和以前一样）、“使用此代理”（填写 `http://地址:端口` 或 `socks5://地址:端口`，不支持用户名和密码）或“不使用代理”。适用于在线页和图片、软件更新、角色列表、翻译和 Mod 下载，从下一次请求起生效，GameBanana 页面在下次打开时采用。“测试连接”会连接 GitHub、GameBanana 和终末地官网，显示每个用了多久或失败的原因。
 - **4.8.9**：在线页的“按更新时间排序”改用 GameBanana 的“最近修改”顺序，不再漏掉 Mod（终末地 Skins 下的 Enemies 原来两个 Mod 一个都不显示），并按卡片上的日期排列。终末地的角色列表补上小刻和米米诺，以前缓存的名单也会补上内置名单里新加的角色。“按角色浏览”标题旁的 **A–Z** 按名称排序角色（中文按拼音），选择会记住，收藏的角色仍在最前。角色栏里的“全部 Skins”去掉了，子分类标签里的“全部”是同一个范围。GameBanana 把绝区零的三个角色放进一个分组后，角色列表只剩这三个角色的分类，现在恢复完整。
@@ -37,7 +81,6 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 - **4.8.1**：在线页按 GameBanana 分类浏览，跨页按点赞、下载量和更新时间排序；修复在线页重复加载和拖拽最大化黑屏。
 - **4.8.0**：全部页面重新设计（导航栏和标题栏搜索、卡片式仪表盘与设置、带命令栏的 Mod 工作区、带抽屉的在线页、三个视图的更新页、一列卡片的快捷键页、更清楚的对话框），并修复五处可能误删文件或留下失效链接的问题。
 - **4.7**：预设图片与图片切换、浮窗外观、鼠标穿透和自动对比度、不含 Mod 文件的方案分享、首次安装选择语言和游戏、每个 Mod 的“默认”槽位、批量操作；4.7.1–4.7.3 带来 .NET 8 更新器、更稳定的在线角色列表和俄语界面。
-- **4.9.0:** The overlay can recognise the current character and switch to its Mod: turn on **Recognise character**, choose a region where the game shows the character, and use **Remember character** or let Windows' own text recognition read the name (new; not yet checked in a real game). With pictures on, the overlay widens and shows 150×200 slot cards, and new preset pictures are saved at 1280 pixels. The first open shows a tour of the overlay; feature search marks core and common features and has a **Close** button. Mod previews no longer pick up texture maps, a Mod installed from the Online page keeps up to 8 GameBanana screenshots, a local Mod without a preview can fetch them, and several previews can be browsed with **Set as cover**. Tracked Mods are checked for updates 25 at a time. Category folders no longer stop character folders from being created automatically, and up to 4 levels of single-folder wrapping are removed from new archives.
 - **4.8.11:** The Online page is smoother: requests use compression and give up a connection after 10 seconds, at most 6 images download at once with the large preview in details first, recent images stay in memory, and an archive download that receives nothing for 45 seconds fails instead of hanging. Mod details open with the original text and the translation follows; when the translation service cannot be reached, the first failure stops the rest. While online Mods download, the Repositories page keeps working, a finished download no longer jumps to its character, and the character list keeps its scroll position. Turning on several 3DMigoto Mods that share generic file names such as `merged.ini` no longer asks to confirm a conflict. In an Endfield repository, **Check Endfield Mod compatibility** lists Mods that need a newer EFMI or XXMI DLL, use the old matching form or miss RabbitFX, without changing any file.
 - **4.8.10:** Settings › Network chooses how the app reaches the internet: **Use the system proxy** (the default, as before), **Use this proxy** with `http://host:port` or `socks5://host:port` (no user name or password), or **No proxy**. It covers the Online page and its images, app updates, character lists, translations and Mod downloads, applies from the next request, and reaches the GameBanana page the next time it opens. **Test connection** tries GitHub, GameBanana and the official Endfield site and shows the time or the reason for each.
 - **4.8.9:** Sort by updated time on the Online page asks GameBanana for the latest-modified order, so it no longer leaves Mods out (Endfield's Skins › Enemies showed none of its two) and follows the dates on the cards. Endfield's character list gains Kay and Mimino, and a list cached earlier picks up characters added to the built-in list. An **A–Z** button beside Browse by character sorts the characters by name (pinyin in Chinese) and is remembered; favorites stay first. The rail's All Skins entry is gone, since All among the subcategory chips shows the same Mods. Zenless Zone Zero's character list is complete again after GameBanana grouped three of its characters.
@@ -53,6 +96,8 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 - **4.7:** preset pictures and switching by picture, overlay looks, click-through and automatic contrast, sharing a preset without Mod files, a language and game choice on first install, a Default slot for every Mod, and batch actions; 4.7.1–4.7.3 added a .NET 8 updater, more reliable online character lists and a Russian interface.
 
 详细变化 / Details: [4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.0/docs/releases/v4.9.0.md) · [4.8.11](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.11/docs/releases/v4.8.11.md) · [4.8.10](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.10/docs/releases/v4.8.10.md) · [4.8.9](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.9/docs/releases/v4.8.9.md) · [4.8.8](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.8/docs/releases/v4.8.8.md) · [4.8.7](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.7/docs/releases/v4.8.7.md) · [4.8.6](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.6/docs/releases/v4.8.6.md) · [4.8.5](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.5/docs/releases/v4.8.5.md) · [4.8.4](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.4/docs/releases/v4.8.4.md) · [4.8.3](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.3/docs/releases/v4.8.3.md) · [4.8.2](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.2/docs/releases/v4.8.2.md) · [4.8.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.1/docs/releases/v4.8.1.md) · [4.8.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.8.0.md) · [4.7.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.7.0.md) · [完整更新日志 / Full changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md)
+
+</details>
 
 ## 界面 / Interface
 
@@ -108,10 +153,18 @@ Third-party Mods and loaders may lead to account penalties. File or simulated te
 
 ## 历史版本与实验 / History and Experiments
 
-下列页面保留各版本当时的行为和结论；“不发送 F10”等描述适用于旧版。当前操作请使用上方 4.8 文档。
+下列页面保留各版本当时的行为和结论；“不发送 F10”等描述适用于旧版。当前操作请使用上方的使用手册。
 
-These pages preserve their original behavior and findings. Statements such as “does not send F10” describe older releases. Use the 4.8 guides above for current operation.
+These pages preserve their original behavior and findings. Statements such as “does not send F10” describe older releases. Use the guides above for current operation.
 
+- [[4.8.11 正式版|正式版-v4.8.11]] · [[Stable 4.8.11|Stable-Release-v4.8.11]]
+- [[4.8.10 正式版|正式版-v4.8.10]] · [[Stable 4.8.10|Stable-Release-v4.8.10]]
+- [[4.8.9 正式版|正式版-v4.8.9]] · [[Stable 4.8.9|Stable-Release-v4.8.9]]
+- [[4.8.8 正式版|正式版-v4.8.8]] · [[Stable 4.8.8|Stable-Release-v4.8.8]]
+- [[4.8.7 正式版|正式版-v4.8.7]] · [[Stable 4.8.7|Stable-Release-v4.8.7]]
+- [[4.8.6 正式版|正式版-v4.8.6]] · [[Stable 4.8.6|Stable-Release-v4.8.6]]
+- [[4.8.5 正式版|正式版-v4.8.5]] · [[Stable 4.8.5|Stable-Release-v4.8.5]]
+- [[4.8.4 正式版|正式版-v4.8.4]] · [[Stable 4.8.4|Stable-Release-v4.8.4]]
 - [[4.8.3 正式版|正式版-v4.8.3]] · [[Stable 4.8.3|Stable-Release-v4.8.3]]
 - [[4.8.2 正式版|正式版-v4.8.2]] · [[Stable 4.8.2|Stable-Release-v4.8.2]]
 - [[4.6.0 正式版|正式版-v4.6.0]] · [[Stable 4.6.0|Stable-Release-v4.6.0]] · [[升级到 4.6.0|升级到-v4.6.0]] · [[Upgrade to 4.6.0|Upgrade-to-v4.6.0]]
