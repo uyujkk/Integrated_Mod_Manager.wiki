@@ -1,6 +1,11 @@
 # Integrated Mod Manager Wiki
 
-当前正式版 / Current stable: **[v4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.9.0)**
+当前正式版 / Current stable: **[v4.9.1](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.9.1)**
+
+> [!IMPORTANT]
+> **4.9.1 是重要安全更新，建议所有用户升级。** 它修复了 4.9.0 发布后代码审查发现的会删除、覆盖或损坏文件的问题，没有新增功能。从 4.9.0 在软件内更新时，请不要在更新过程中关机或强制结束程序，也可以用 4.9.1 的安装版覆盖安装。
+>
+> **4.9.1 is an important security update. We recommend that everyone upgrades.** It fixes problems found in a code review after 4.9.0 that could delete, overwrite or damage files, and adds no features. When updating from 4.9.0 in the app, do not shut down or force-close the program during the update; you can also install the 4.9.1 Setup over the existing install.
 
 用于 Windows 的 Mod 仓库、部署、浏览下载与预设管理工具。可以运行安装版 `Integrated_Mod_Manager-Setup-vX.X.X.exe`（只为当前账户安装，不需要管理员权限），也可以用免安装的 ZIP：完整解压并保留 `WinUI3` 目录，使用根目录 `IntegratedModManager.exe` 启动。需要 Windows 10 1809 或更高版本、x64 和 .NET 8 x64 运行时。
 
@@ -10,7 +15,7 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 
 | 内容 / Topic | 中文 | English |
 | --- | --- | --- |
-| 当前版本、安装升级与已知问题 / Release, install, upgrade and known issues | [4.9.0 正式版](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/正式版-v4.9.0) | [Stable 4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Stable-Release-v4.9.0) |
+| 当前版本、安装升级与已知问题 / Release, install, upgrade and known issues | [4.9.1 正式版](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/正式版-v4.9.1) | [Stable 4.9.1](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Stable-Release-v4.9.1) |
 | 快速上手 / Quick start | [快速上手](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/快速上手.md) | [Quick Start](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Quick-Start.md) |
 | 完整说明 / Full guide | [用户手册](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/用户手册.md) | [User Guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/User-Guide.md) |
 | 仓库、组合与单 Mod 状态 / Repository, combinations and single-Mod state | [组合与状态预设](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/组合与状态预设-v4.5) · [状态槽位](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/状态槽位.md) · [组合预设](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/组合预设.md) | [Combination and State Presets](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Combination-and-State-Presets-v4.5) · [State Slots](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/State-Slots.md) · [Combination Presets](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Combination-Presets.md) |
@@ -19,7 +24,7 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 | 开发者工具（单独下载）/ Developer Tools (separate download) | [开发者工具](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Developer-Tools#中文) | [Developer Tools](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Developer-Tools#english) |
 | 内置终末地启动 / Integrated Endfield launch | [终末地启动](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/终末地启动.md) | [Endfield Launch](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Endfield-Launch.md) |
 
-[下载 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.9.0) · [软件结构 / Software structure](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/development/Software-Structure.md)
+[下载 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.9.1) · [软件结构 / Software structure](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/development/Software-Structure.md)
 
 ## 4.9 新增 / What's New in 4.9
 
@@ -35,12 +40,13 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 - **Mod previews:** texture maps are no longer taken for previews; a Mod installed from the Online page keeps up to 8 GameBanana screenshots, a local Mod without a preview can fetch them, and several previews can be browsed with **Set as cover**.
 - **Updates and folders:** tracked Mods are checked for updates 25 at a time; category folders no longer stop character folders from being created automatically, and up to 4 levels of single-folder wrapping are removed from new archives.
 
-[4.9.0 发布说明 / Release notes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.9.0.md) · [验证范围 / Verification scope](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v4.9.0.md)
+[4.9.1 发布说明 / Release notes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.9.1.md) · [4.9.0 发布说明 / Release notes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.9.0.md) · [验证范围 / Verification scope](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v4.9.0.md)
 
 ## 版本历史 / Version History
 
 | 版本 / Version | 主要内容 | Highlights | 说明 / Notes |
 | --- | --- | --- | --- |
+| **4.9.1** | 重要安全更新：删除和撤销只作用于确认过的文件夹，不再把你的文件夹当成管理器的副本，设置不再被清空，应用更新被打断后可以还原 | Important security update: deleting and undoing act only on confirmed folders, your folders are no longer taken for the manager's copies, settings are no longer emptied, and a cut-off app update is put back | [4.9.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.9.1.md) |
 | **4.9.0** | 浮窗角色识别（新功能）、更大的浮窗图片和导览、更好的 Mod 预览图、批量检查更新 | Character recognition in the overlay (new), larger overlay pictures and a tour, better Mod previews, batched update checks | [4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.9.0.md) |
 | **4.8.11** | 在线页更流畅、Mod 详情不等翻译、下载时仓库页可用、不再误报 3DMigoto 冲突、终末地 Mod 兼容性检查 | Smoother Online page, Mod details without waiting for translation, Repositories usable during downloads, no false 3DMigoto conflicts, Endfield Mod compatibility check | [4.8.11](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.11.md) |
 | **4.8.10** | 网络代理设置（系统代理、自己填写或不用代理）和连接测试 | Network proxy setting (system, your own or none) with a connection test | [4.8.10](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.10.md) |
@@ -95,7 +101,7 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 - **4.8.0:** every page redesigned (navigation pane with title-bar search, card-based Dashboard and Settings, a Mod workspace with a command bar, an Online page with a drawer, Updates in three views, Shortcuts as one column of cards, clearer dialogs), and five fixes for problems that could delete the wrong files or leave broken links.
 - **4.7:** preset pictures and switching by picture, overlay looks, click-through and automatic contrast, sharing a preset without Mod files, a language and game choice on first install, a Default slot for every Mod, and batch actions; 4.7.1–4.7.3 added a .NET 8 updater, more reliable online character lists and a Russian interface.
 
-详细变化 / Details: [4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.0/docs/releases/v4.9.0.md) · [4.8.11](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.11/docs/releases/v4.8.11.md) · [4.8.10](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.10/docs/releases/v4.8.10.md) · [4.8.9](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.9/docs/releases/v4.8.9.md) · [4.8.8](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.8/docs/releases/v4.8.8.md) · [4.8.7](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.7/docs/releases/v4.8.7.md) · [4.8.6](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.6/docs/releases/v4.8.6.md) · [4.8.5](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.5/docs/releases/v4.8.5.md) · [4.8.4](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.4/docs/releases/v4.8.4.md) · [4.8.3](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.3/docs/releases/v4.8.3.md) · [4.8.2](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.2/docs/releases/v4.8.2.md) · [4.8.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.1/docs/releases/v4.8.1.md) · [4.8.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.8.0.md) · [4.7.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.7.0.md) · [完整更新日志 / Full changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md)
+详细变化 / Details: [4.9.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.1/docs/releases/v4.9.1.md) · [4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.0/docs/releases/v4.9.0.md) · [4.8.11](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.11/docs/releases/v4.8.11.md) · [4.8.10](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.10/docs/releases/v4.8.10.md) · [4.8.9](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.9/docs/releases/v4.8.9.md) · [4.8.8](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.8/docs/releases/v4.8.8.md) · [4.8.7](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.7/docs/releases/v4.8.7.md) · [4.8.6](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.6/docs/releases/v4.8.6.md) · [4.8.5](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.5/docs/releases/v4.8.5.md) · [4.8.4](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.4/docs/releases/v4.8.4.md) · [4.8.3](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.3/docs/releases/v4.8.3.md) · [4.8.2](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.2/docs/releases/v4.8.2.md) · [4.8.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.1/docs/releases/v4.8.1.md) · [4.8.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.8.0.md) · [4.7.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.7.0.md) · [完整更新日志 / Full changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md)
 
 </details>
 
@@ -127,6 +133,7 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 | 仓库、复制与联接、下载、更新、备份 / Repositories, deployment, downloads, updates, backups | 稳定功能 / Stable |
 | 组合预设、恢复到加载器 / Combination presets and loader state restore | 稳定功能；匹配数值型 `global persist` / Stable for matching numeric `global persist` values |
 | 4.8 界面 / 4.8 interface | 每一步都与改动前的构建对比整窗截图（中英俄 × 浅色、深色）；高对比度、讲述人和 Tab 顺序未逐页手动检查 / Whole-window screenshots compared with the previous build at every step (Chinese, English, Russian × light, dark); high contrast, Narrator and Tab order not checked page by page |
+| 4.9.1 安全修复 / 4.9.1 security fixes | Core 测试（2471 个）、更新器测试（60 个）、编译好的更新器和启动器的跨进程检查，以及发布流程的全部界面测试和从 4.9.0 升级、回滚的演练已通过；没有在真实游戏和真实 Mod 库上逐一操作删除、撤销、恢复组合和更新替换，也没有在真实安装上做断电测试 / Core tests (2471), updater tests (60), a cross-process check with the built updater and launcher, every UI test in the release workflow and an upgrade-and-rollback rehearsal from 4.9.0 passed; deleting, undoing, restoring combinations and update replacement were not each tried on a real game and Mod library, and no power cut was tested on a real install |
 | 4.9.0 浮窗角色识别、预览图与批量更新检查 / 4.9.0 overlay character recognition, previews and batched update checks | Core 测试（2227 个）、本机 40 个界面测试和发布流程的全部界面测试已通过；角色识别只用仿游戏界面的图片检查过，尚未在真实游戏中核对；导览和标签只在深色、中文下截图检查 / Core tests (2227), 40 local UI tests and every UI test in the release workflow passed; character recognition was checked only with pictures made to look like a game interface, not yet in a real game; the tour and labels were checked with screenshots only in the dark theme and Chinese |
 | 4.8.11 在线页、下载时的仓库页与终末地兼容性检查 / 4.8.11 Online page, Repositories during downloads and Endfield compatibility check | 自动测试（包括本机模拟的服务器）和发布流程的界面测试已通过；没有在慢速网络或翻译服务连不上的真实网络下手动核对；兼容性检查没有截图检查 / Automated tests (including local stand-in servers) and the release workflow's UI tests passed; not checked by hand on a slow network or where the translation service cannot be reached; the compatibility check was not checked with screenshots |
 | 4.8.10 网络代理设置 / 4.8.10 network proxy setting | 单元测试和本机模拟的代理已验证；没有用真实的代理服务器手动试过，只在深色主题和中文界面下截图检查 / Verified with unit tests and a local stand-in proxy; not tried by hand with a real proxy server, and checked with screenshots only in the dark theme and Chinese |
@@ -157,6 +164,7 @@ Third-party Mods and loaders may lead to account penalties. File or simulated te
 
 These pages preserve their original behavior and findings. Statements such as “does not send F10” describe older releases. Use the guides above for current operation.
 
+- [[4.9.0 正式版|正式版-v4.9.0]] · [[Stable 4.9.0|Stable-Release-v4.9.0]]
 - [[4.8.11 正式版|正式版-v4.8.11]] · [[Stable 4.8.11|Stable-Release-v4.8.11]]
 - [[4.8.10 正式版|正式版-v4.8.10]] · [[Stable 4.8.10|Stable-Release-v4.8.10]]
 - [[4.8.9 正式版|正式版-v4.8.9]] · [[Stable 4.8.9|Stable-Release-v4.8.9]]
@@ -188,7 +196,7 @@ These pages preserve their original behavior and findings. Statements such as �
 
 ## 项目入口 / Project
 
-[Source](https://github.com/uyujkk/Integrated_Mod_Manager) · [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs) · [Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md) · [Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v4.9.0.md) · [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
+[Source](https://github.com/uyujkk/Integrated_Mod_Manager) · [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs) · [Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md) · [Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v4.9.1.md) · [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
 
 维护者 / Maintainer: uyujkk。感谢 / Thanks to [CaramelizedCUDA](https://github.com/CaramelizedCUDA) for the retained Bandizip fallback ([PR #4](https://github.com/uyujkk/Integrated_Mod_Manager/pull/4)). Developer Tools are a separate download with the app's version; see [[Developer Tools|Developer-Tools]].
 

@@ -1,9 +1,9 @@
 **开始 / Start**
 
 - [[Wiki 首页 / Home|Home]]
-- [下载 4.9.0 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.9.0)
-- [[中文：4.9.0 正式版|正式版-v4.9.0]]
-- [[English: Stable 4.9.0|Stable-Release-v4.9.0]]
+- [下载 4.9.1 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.9.1)
+- [[中文：4.9.1 正式版|正式版-v4.9.1]]
+- [[English: Stable 4.9.1|Stable-Release-v4.9.1]]
 - [[开发者工具 / Developer Tools|Developer-Tools]]
 
 **使用手册 / Guides**
@@ -19,6 +19,7 @@
 
 **发布记录 / Release Notes**
 
+- [4.9.1 重要安全更新 / Important Security Update](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.1/docs/releases/v4.9.1.md)
 - [4.9.0 浮窗角色识别、更清晰的预览图和批量更新检查 / Overlay Character Recognition, Sharper Previews and Batched Update Checks](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.0/docs/releases/v4.9.0.md)
 - [4.8.11 更流畅的在线页、下载时可用的仓库页和终末地兼容性检查 / Smoother Online Page, Usable Repositories During Downloads and Endfield Compatibility Check](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.11/docs/releases/v4.8.11.md)
 - [4.8.10 网络代理设置 / Network Proxy Setting](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.10/docs/releases/v4.8.10.md)
@@ -43,6 +44,7 @@
 
 **历史页面与实验 / Historical Pages and Experiments**
 
+- [[4.9.0 正式版（历史）|正式版-v4.9.0]] · [[Stable 4.9.0 (history)|Stable-Release-v4.9.0]]
 - [[4.8.11 正式版（历史）|正式版-v4.8.11]] · [[Stable 4.8.11 (history)|Stable-Release-v4.8.11]]
 - [[4.8.10 正式版（历史）|正式版-v4.8.10]] · [[Stable 4.8.10 (history)|Stable-Release-v4.8.10]]
 - [[4.8.9 正式版（历史）|正式版-v4.8.9]] · [[Stable 4.8.9 (history)|Stable-Release-v4.8.9]]
@@ -71,8 +73,8 @@
 - [Source](https://github.com/uyujkk/Integrated_Mod_Manager)
 - [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs)
 - [软件结构 / Software Structure](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/development/Software-Structure.md)
-- [4.9.0 Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v4.9.0.md)
-- [Licensing / 许可证](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.0/docs/LICENSING.md)
+- [4.9.1 Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v4.9.1.md)
+- [Licensing / 许可证](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.1/docs/LICENSING.md)
 - [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
 - 反馈 QQ 群 / QQ group: 1041384622
 - [Discord](https://discord.gg/G9nszEQgrV)

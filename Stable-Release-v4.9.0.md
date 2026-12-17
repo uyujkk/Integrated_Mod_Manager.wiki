@@ -2,7 +2,9 @@
 
 [[中文|正式版-v4.9.0]] · [[Home]] · [Download v4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.9.0)
 
-4.9.0 is the current stable release. It follows 4.8.11 and adds character recognition to the overlay, larger overlay pictures with a first-use tour, better Mod previews and batched update checks. Character recognition is new and not yet checked in a real game. Earlier: [[Stable 4.8.11|Stable-Release-v4.8.11]]. Original notes: [4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.0/docs/releases/v4.9.0.md).
+> History: the current release is [[4.9.1|Stable-Release-v4.9.1]], an important security update. We recommend that everyone upgrades.
+
+4.9.0 was the current stable release when this page was written. It follows 4.8.11 and adds character recognition to the overlay, larger overlay pictures with a first-use tour, better Mod previews and batched update checks. Character recognition is new and not yet checked in a real game. Earlier: [[Stable 4.8.11|Stable-Release-v4.8.11]]. Original notes: [4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.0/docs/releases/v4.9.0.md).
 
 ## What's new
 

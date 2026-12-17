@@ -2,7 +2,7 @@
 
 [[中文|正式版-v4.8.11]] · [[Home]] · [Download v4.8.11](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.8.11)
 
-> History: the current release is [[4.9.0|Stable-Release-v4.9.0]].
+> History: the current release is [[4.9.1|Stable-Release-v4.9.1]].
 
 4.8.11 was the current stable release when this page was written. It follows 4.8.10: a smoother Online page, a Repositories page that stays usable during downloads, no false 3DMigoto conflicts and the Endfield Mod compatibility check. Earlier: [[Stable 4.8.10|Stable-Release-v4.8.10]]. Original notes: [4.8.11](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.11/docs/releases/v4.8.11.md).
 
