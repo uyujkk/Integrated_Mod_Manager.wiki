@@ -1,6 +1,6 @@
 # Stable v4.6.0
 
-> History: the current release is [[4.8.2|Stable-Release-v4.8.2]]. 4.6.1 (2026-10-29) was the last fix release for 4.6: [release notes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.1/docs/releases/v4.6.1.md). It updates in the app from 4.6.0.
+> History: the current release is [[5.0.0|Stable-Release-v5.0.0]]. 4.6.1 (2026-10-29) was the last fix release for 4.6: [release notes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.1/docs/releases/v4.6.1.md). It updates in the app from 4.6.0.
 
 [[中文|正式版-v4.6.0]] · [[Home]] · [[Install and upgrade|Upgrade-to-v4.6.0]] · [Download v4.6.0](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.6.0)
 

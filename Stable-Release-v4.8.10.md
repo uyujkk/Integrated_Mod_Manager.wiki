@@ -2,7 +2,7 @@
 
 [[中文|正式版-v4.8.10]] · [[Home]] · [Download v4.8.10](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.8.10)
 
-> History: the current release is [[4.9.1|Stable-Release-v4.9.1]].
+> History: the current release is [[5.0.0|Stable-Release-v5.0.0]].
 
 4.8.10 was the current stable release when this page was written. It follows 4.8.9 and adds the Network setting for the proxy. Earlier: [[Stable 4.8.9|Stable-Release-v4.8.9]]. Original notes: [4.8.10](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.10/docs/releases/v4.8.10.md).
 

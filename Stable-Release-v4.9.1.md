@@ -5,7 +5,9 @@
 > [!IMPORTANT]
 > **An important security update. We recommend that everyone upgrades.** A code review after 4.9.0 found problems that could delete, overwrite or damage files: some could delete folders outside the repository or the loader folder, some lost files, links or records when a delete, an undo, a combination restore or an update failed, and one emptied the settings at startup. This release fixes them and adds no features.
 
-4.9.1 is the current stable release. It follows 4.9.0 and only fixes problems found in a code review after 4.9.0 that could delete, overwrite or damage files; it adds no features. Earlier: [[Stable 4.9.0|Stable-Release-v4.9.0]]. Original notes: [4.9.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.1/docs/releases/v4.9.1.md).
+> History: the current release is [[5.0.0|Stable-Release-v5.0.0]], which includes the security fixes on this page.
+
+4.9.1 was the current stable release when this page was written. It follows 4.9.0 and only fixes problems found in a code review after 4.9.0 that could delete, overwrite or damage files; it adds no features. Earlier: [[Stable 4.9.0|Stable-Release-v4.9.0]]. Original notes: [4.9.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.1/docs/releases/v4.9.1.md).
 
 ## What's new
 

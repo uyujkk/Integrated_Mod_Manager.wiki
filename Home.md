@@ -1,11 +1,11 @@
 # Integrated Mod Manager Wiki
 
-当前正式版 / Current stable: **[v4.9.1](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.9.1)**
+当前正式版 / Current stable: **[v5.0.0](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v5.0.0)**
 
 > [!IMPORTANT]
-> **4.9.1 是重要安全更新，建议所有用户升级。** 它修复了 4.9.0 发布后代码审查发现的会删除、覆盖或损坏文件的问题，没有新增功能。从 4.9.0 在软件内更新时，请不要在更新过程中关机或强制结束程序，也可以用 4.9.1 的安装版覆盖安装。
+> **还在用 4.9.0 或更早版本的话，请尽快升级。** 旧版本有会误删、覆盖或损坏文件的问题，4.9.1 起已修复，5.0.0 也包含这些修复。在软件内更新时，请不要在更新过程中关机或强制结束程序，也可以用安装版覆盖安装。
 >
-> **4.9.1 is an important security update. We recommend that everyone upgrades.** It fixes problems found in a code review after 4.9.0 that could delete, overwrite or damage files, and adds no features. When updating from 4.9.0 in the app, do not shut down or force-close the program during the update; you can also install the 4.9.1 Setup over the existing install.
+> **Still on 4.9.0 or earlier? Please upgrade soon.** Those versions have problems that can delete, overwrite or damage files. They are fixed since 4.9.1, and 5.0.0 includes the fixes. When updating in the app, do not shut down or force-close the program during the update; you can also install over it with Setup.
 
 用于 Windows 的 Mod 仓库、部署、浏览下载与预设管理工具。可以运行安装版 `Integrated_Mod_Manager-Setup-vX.X.X.exe`（只为当前账户安装，不需要管理员权限），也可以用免安装的 ZIP：完整解压并保留 `WinUI3` 目录，使用根目录 `IntegratedModManager.exe` 启动。需要 Windows 10 1809 或更高版本、x64 和 .NET 8 x64 运行时。
 
@@ -15,37 +15,40 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 
 | 内容 / Topic | 中文 | English |
 | --- | --- | --- |
-| 当前版本、安装升级与已知问题 / Release, install, upgrade and known issues | [4.9.1 正式版](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/正式版-v4.9.1) | [Stable 4.9.1](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Stable-Release-v4.9.1) |
+| 当前版本、安装升级与已知问题 / Release, install, upgrade and known issues | [5.0.0 正式版](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/正式版-v5.0.0) | [Stable 5.0.0](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Stable-Release-v5.0.0) |
 | 快速上手 / Quick start | [快速上手](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/快速上手.md) | [Quick Start](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Quick-Start.md) |
 | 完整说明 / Full guide | [用户手册](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/用户手册.md) | [User Guide](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/User-Guide.md) |
 | 仓库、组合与单 Mod 状态 / Repository, combinations and single-Mod state | [组合与状态预设](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/组合与状态预设-v4.5) · [状态槽位](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/状态槽位.md) · [组合预设](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/组合预设.md) | [Combination and State Presets](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Combination-and-State-Presets-v4.5) · [State Slots](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/State-Slots.md) · [Combination Presets](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Combination-Presets.md) |
-| 快捷键、浮窗与角色识别 / Shortcuts, overlay and character recognition | [快捷键与浮窗](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/快捷键与浮窗.md) | [Shortcut Panel and Overlay](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Shortcut-Panel.md) |
+| 快捷键、浮窗、轮盘与角色识别 / Shortcuts, overlay, wheel and character recognition | [快捷键与浮窗](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/快捷键与浮窗.md) | [Shortcut Panel and Overlay](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Shortcut-Panel.md) |
 | 在线浏览与下载 / Browse and download | [浏览与下载](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/浏览与下载.md) | [Browse and Download](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Browse-and-Download.md) |
 | 开发者工具（单独下载）/ Developer Tools (separate download) | [开发者工具](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Developer-Tools#中文) | [Developer Tools](https://github.com/uyujkk/Integrated_Mod_Manager/wiki/Developer-Tools#english) |
 | 内置终末地启动 / Integrated Endfield launch | [终末地启动](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/zh-CN/终末地启动.md) | [Endfield Launch](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Endfield-Launch.md) |
 
-[下载 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v4.9.1) · [软件结构 / Software structure](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/development/Software-Structure.md)
+[下载 / Download](https://github.com/uyujkk/Integrated_Mod_Manager/releases/tag/v5.0.0) · [软件结构 / Software structure](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/development/Software-Structure.md)
 
-## 4.9 新增 / What's New in 4.9
+## 5.0 新增 / What's New in 5.0
 
-- **角色识别（新功能，尚未在真实游戏中核对）**：在浮窗里打开“自动识别角色”，框选游戏显示角色的区域。用“记住当前角色”保存参考图，或者让 Windows 自带的文字识别读出角色名，浮窗就会切换到这个角色的 Mod。
-- **浮窗**：显示图片时加宽，槽位卡片为 150×200，新截的预设图片为 1280 像素。第一次打开时有导览，标出核心和常用部分。
-- **功能搜索**：磁贴和结果标注核心和常用功能，搜索框旁边有“收起”按钮。
-- **Mod 预览图**：不再误用贴图；从在线页安装的 Mod 最多保存 8 张 GameBanana 展示图，没有预览图的本地 Mod 可以下载，多张预览图可以左右切换并“设为封面”。
-- **更新和文件夹**：已追踪的 Mod 每次最多 25 个一起检查更新；分类文件夹不再妨碍自动创建角色文件夹，新压缩包最多去掉 4 层只有一个文件夹的包装。
+- **在游戏里换 Mod**：浮窗分成“模组”“预设”“快捷键”三页，可以启用、停用、替换、逐个切换、恢复原皮和撤销，用的是和主窗口一样的检查和备份。
+- **选择轮盘**：按住一个键，在鼠标周围选 Mod、搭配或 Mod 的预设，松开就换上；可以用鼠标侧键。
+- **换好就能看到**：终末地里可以自动刷新游戏；让加载器缓存着色器后，切换从好几秒降到约 1 秒（一台电脑上的结果）。
+- **搭配和随机换装**：把一个角色的衣服、武器和特效存成一套；随机换一套，或让它定时、在启动时、角色出场时自动换。
+- **浮窗外观**：硬朗工业、毛玻璃、精致层次、重工科幻四种风格，轮盘可以调透明，浮窗还能收成一行或一个悬浮球。
+- **角色识别**：终末地里看队伍栏就知道主控是谁，不用框选；其他游戏先看名字再比对图片。识别更快，支持 HDR 显示器，可以锁定当前角色。
 
-- **Character recognition (new, not yet checked in a real game):** turn on **Recognise character** in the overlay and choose a region where the game shows the character. Use **Remember character** to save a reference picture, or let Windows' own text recognition read the name; the overlay then switches to that character's Mod.
-- **Overlay:** with pictures on, it widens and shows 150×200 slot cards, and new preset pictures are saved at 1280 pixels. The first open shows a tour that marks core and common parts.
-- **Feature search:** tiles and results mark core and common features, and a **Close** button sits beside the search box.
-- **Mod previews:** texture maps are no longer taken for previews; a Mod installed from the Online page keeps up to 8 GameBanana screenshots, a local Mod without a preview can fetch them, and several previews can be browsed with **Set as cover**.
-- **Updates and folders:** tracked Mods are checked for updates 25 at a time; category folders no longer stop character folders from being created automatically, and up to 4 levels of single-folder wrapping are removed from new archives.
+- **Switching Mods in the game:** the overlay has the pages **Mods**, **Presets** and **Keys**. It enables, disables, replaces and steps through Mods, brings back the original look and undoes, with the main window's checks and backups.
+- **Selection wheel:** hold a key, choose a Mod, an outfit or one of a Mod's presets around the mouse, and release. Side buttons of the mouse work too.
+- **Seeing the change:** in Endfield the game can refresh itself, and with the loader keeping its compiled shaders a switch went from several seconds to about one (on one computer).
+- **Outfits and random Mods:** save a character's clothes, weapons and effects as one set; switch to a random Mod, or let one come on a timer, at the start or when a character comes into the field.
+- **Looks:** the styles Industrial, Frosted glass, Refined and Heavy sci-fi, a wheel you can see through, and an overlay that shrinks to one row or to a ball.
+- **Character recognition:** in Endfield the squad bar says who is controlled, with no region to select; elsewhere the name is read first and pictures are compared after that. It is faster, works on HDR displays and can be locked.
 
-[4.9.1 发布说明 / Release notes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.9.1.md) · [4.9.0 发布说明 / Release notes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.9.0.md) · [验证范围 / Verification scope](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v4.9.0.md)
+[5.0.0 完整更新说明 / Full release notes](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v5.0.0.md) · [验证范围 / Verification scope](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v5.0.0.md)
 
 ## 版本历史 / Version History
 
 | 版本 / Version | 主要内容 | Highlights | 说明 / Notes |
 | --- | --- | --- | --- |
+| **5.0.0** | 在游戏里换 Mod：三页浮窗、选择轮盘、自动刷新、搭配、随机换装、四种浮窗风格和悬浮球 | Switching Mods in the game: an overlay with three pages, a selection wheel, automatic refresh, outfits, random Mods, four overlay styles and a ball | [5.0.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v5.0.0.md) |
 | **4.9.1** | 重要安全更新：删除和撤销只作用于确认过的文件夹，不再把你的文件夹当成管理器的副本，设置不再被清空，应用更新被打断后可以还原 | Important security update: deleting and undoing act only on confirmed folders, your folders are no longer taken for the manager's copies, settings are no longer emptied, and a cut-off app update is put back | [4.9.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.9.1.md) |
 | **4.9.0** | 浮窗角色识别（新功能）、更大的浮窗图片和导览、更好的 Mod 预览图、批量检查更新 | Character recognition in the overlay (new), larger overlay pictures and a tour, better Mod previews, batched update checks | [4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.9.0.md) |
 | **4.8.11** | 在线页更流畅、Mod 详情不等翻译、下载时仓库页可用、不再误报 3DMigoto 冲突、终末地 Mod 兼容性检查 | Smoother Online page, Mod details without waiting for translation, Repositories usable during downloads, no false 3DMigoto conflicts, Endfield Mod compatibility check | [4.8.11](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/v4.8.11.md) |
@@ -101,30 +104,31 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 - **4.8.0:** every page redesigned (navigation pane with title-bar search, card-based Dashboard and Settings, a Mod workspace with a command bar, an Online page with a drawer, Updates in three views, Shortcuts as one column of cards, clearer dialogs), and five fixes for problems that could delete the wrong files or leave broken links.
 - **4.7:** preset pictures and switching by picture, overlay looks, click-through and automatic contrast, sharing a preset without Mod files, a language and game choice on first install, a Default slot for every Mod, and batch actions; 4.7.1–4.7.3 added a .NET 8 updater, more reliable online character lists and a Russian interface.
 
-详细变化 / Details: [4.9.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.1/docs/releases/v4.9.1.md) · [4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.0/docs/releases/v4.9.0.md) · [4.8.11](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.11/docs/releases/v4.8.11.md) · [4.8.10](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.10/docs/releases/v4.8.10.md) · [4.8.9](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.9/docs/releases/v4.8.9.md) · [4.8.8](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.8/docs/releases/v4.8.8.md) · [4.8.7](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.7/docs/releases/v4.8.7.md) · [4.8.6](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.6/docs/releases/v4.8.6.md) · [4.8.5](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.5/docs/releases/v4.8.5.md) · [4.8.4](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.4/docs/releases/v4.8.4.md) · [4.8.3](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.3/docs/releases/v4.8.3.md) · [4.8.2](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.2/docs/releases/v4.8.2.md) · [4.8.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.1/docs/releases/v4.8.1.md) · [4.8.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.8.0.md) · [4.7.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.7.0.md) · [完整更新日志 / Full changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md)
+详细变化 / Details: [5.0.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v5.0.0/docs/releases/v5.0.0.md) · [4.9.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.1/docs/releases/v4.9.1.md) · [4.9.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.9.0/docs/releases/v4.9.0.md) · [4.8.11](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.11/docs/releases/v4.8.11.md) · [4.8.10](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.10/docs/releases/v4.8.10.md) · [4.8.9](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.9/docs/releases/v4.8.9.md) · [4.8.8](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.8/docs/releases/v4.8.8.md) · [4.8.7](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.7/docs/releases/v4.8.7.md) · [4.8.6](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.6/docs/releases/v4.8.6.md) · [4.8.5](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.5/docs/releases/v4.8.5.md) · [4.8.4](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.4/docs/releases/v4.8.4.md) · [4.8.3](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.3/docs/releases/v4.8.3.md) · [4.8.2](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.2/docs/releases/v4.8.2.md) · [4.8.1](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.1/docs/releases/v4.8.1.md) · [4.8.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.8.0.md) · [4.7.0](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.8.0/docs/releases/v4.7.0.md) · [完整更新日志 / Full changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md)
 
 </details>
 
 ## 界面 / Interface
 
-截图来自 4.8.6 构建（搜索为 4.8.7）的独立副本和仓库自带的模拟测试数据（示例角色和测试 Mod、示例的状态槽位和组合预设、离线样例模式的在线页），不代表实机游戏验证。Screenshots come from an isolated copy of the 4.8.6 build (the search: 4.8.7) with the repository's synthetic test data (a sample character and test Mods, sample state slots and combination presets, the Online page in its offline sample mode); they are not real-game validation.
+截图来自 5.0.0 构建的独立副本和仓库自带的模拟测试数据（示例角色和测试 Mod、示例的状态槽位和组合预设、离线样例模式的在线页），不代表实机游戏验证。Screenshots come from an isolated copy of the 5.0.0 build with the repository's synthetic test data (a sample character and test Mods, sample state slots and combination presets, the Online page in its offline sample mode); they are not real-game validation.
 
-![仪表板与上手清单 / Dashboard with First steps](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/dashboard-v4.8.6.png)
+![仪表板与上手清单 / Dashboard with First steps](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/dashboard-v5.0.0.png)
 
-![Mod 工作区 / Mod workspace](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/repository-v4.8.6.png)
+![Mod 工作区 / Mod workspace](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/repository-v5.0.0.png)
 
-![功能搜索 / Feature search](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/feature-search-v4.8.7.png)
+![功能搜索 / Feature search](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/feature-search-v5.0.0.png)
 
-![在线页与详情 / Online page with details](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/online-details-v4.8.6.png)
+![在线页与详情 / Online page with details](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/online-details-v5.0.0.png)
 
-<img src="https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/state-slots-v4.8.6.png" width="240" alt="状态槽位 / State slots">
-<img src="https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/shortcut-overlay-v4.8.6.png" width="260" alt="置顶浮窗 / Overlay">
+<img src="https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/state-slots-v5.0.0.png" width="240" alt="状态槽位 / State slots">
+<img src="https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/overlay-mods-v5.0.0.png" width="230" alt="游戏内浮窗 / In-game overlay">
+<img src="https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/overlay-wheel-v5.0.0.png" width="330" alt="选择轮盘 / Selection wheel">
 
-![组合预设 / Combination presets](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/combination-presets-v4.8.6.png)
+![组合预设 / Combination presets](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/combination-presets-v5.0.0.png)
 
-![快捷键页 / Shortcuts page](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/shortcut-panel-v4.8.6.png)
+![快捷键页 / Shortcuts page](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/shortcut-panel-v5.0.0.png)
 
-![更新页 / Updates page](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/updates-v4.8.6.png)
+![更新页 / Updates page](https://raw.githubusercontent.com/uyujkk/Integrated_Mod_Manager/main/docs/assets/screenshots/updates-v5.0.0.png)
 
 ## 功能与验证范围 / Features and Verification Limits
 
@@ -133,6 +137,7 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 | 仓库、复制与联接、下载、更新、备份 / Repositories, deployment, downloads, updates, backups | 稳定功能 / Stable |
 | 组合预设、恢复到加载器 / Combination presets and loader state restore | 稳定功能；匹配数值型 `global persist` / Stable for matching numeric `global persist` values |
 | 4.8 界面 / 4.8 interface | 每一步都与改动前的构建对比整窗截图（中英俄 × 浅色、深色）；高对比度、讲述人和 Tab 顺序未逐页手动检查 / Whole-window screenshots compared with the previous build at every step (Chinese, English, Russian × light, dark); high contrast, Narrator and Tab order not checked page by page |
+| 5.0.0 在游戏里换 Mod / 5.0.0 switching Mods in the game | Core 测试（2770 个）、全部界面测试和从 4.9.1 升级、回滚的演练已通过。维护者在终末地里试用过（目录联接部署，4K HDR 显示器），反馈基本正常，没有逐项记录；其他游戏、复制部署和长时间的定时换装没有在真实游戏里试过，发布前最后的几处修复也只有自动测试 / Core tests (2770), every UI test and an upgrade-and-rollback rehearsal from 4.9.1 passed. The maintainer used it in Endfield (directory junctions, a 4K HDR display) and reported basically no problems, without a record of each item; other games, copy deployment and long use of timed random Mods were not tried in a real game, and the last fixes before the release have automated tests only |
 | 4.9.1 安全修复 / 4.9.1 security fixes | Core 测试（2471 个）、更新器测试（60 个）、编译好的更新器和启动器的跨进程检查，以及发布流程的全部界面测试和从 4.9.0 升级、回滚的演练已通过；没有在真实游戏和真实 Mod 库上逐一操作删除、撤销、恢复组合和更新替换，也没有在真实安装上做断电测试 / Core tests (2471), updater tests (60), a cross-process check with the built updater and launcher, every UI test in the release workflow and an upgrade-and-rollback rehearsal from 4.9.0 passed; deleting, undoing, restoring combinations and update replacement were not each tried on a real game and Mod library, and no power cut was tested on a real install |
 | 4.9.0 浮窗角色识别、预览图与批量更新检查 / 4.9.0 overlay character recognition, previews and batched update checks | Core 测试（2227 个）、本机 40 个界面测试和发布流程的全部界面测试已通过；角色识别只用仿游戏界面的图片检查过，尚未在真实游戏中核对；导览和标签只在深色、中文下截图检查 / Core tests (2227), 40 local UI tests and every UI test in the release workflow passed; character recognition was checked only with pictures made to look like a game interface, not yet in a real game; the tour and labels were checked with screenshots only in the dark theme and Chinese |
 | 4.8.11 在线页、下载时的仓库页与终末地兼容性检查 / 4.8.11 Online page, Repositories during downloads and Endfield compatibility check | 自动测试（包括本机模拟的服务器）和发布流程的界面测试已通过；没有在慢速网络或翻译服务连不上的真实网络下手动核对；兼容性检查没有截图检查 / Automated tests (including local stand-in servers) and the release workflow's UI tests passed; not checked by hand on a slow network or where the translation service cannot be reached; the compatibility check was not checked with screenshots |
@@ -146,13 +151,14 @@ A Windows tool for Mod repositories, deployment, browsing, downloads and presets
 | 4.8.2 新浮窗 / 4.8.2 overlay | 测试窗口和合成数据已验证；尚未在真实游戏中核对 / Verified with a test window and synthetic data; not yet checked in a real game |
 | 在线点赞 / Online likes | 离线样例页面已验证；尚未用真实账号验证登录和点赞 / Verified with offline sample pages; sign-in and liking not verified with a real account |
 | 浮窗保存前发送 F10 / F10 before overlay capture | 模拟加载器已验证；尚无真实游戏自动化验证 / Simulated-loader verification; no automated real-game validation yet |
-| F10 热应用、在线自动翻译 / F10 hot apply and online auto-translation | 实验功能 / Experimental |
+| 切换状态槽位（写入后发送 F10）/ Switching state slots (written, then F10) | 稳定功能（5.0 起不再标为实验）；能否生效取决于加载器和 Mod，不保证所有组合都兼容 / Stable, no longer marked experimental since 5.0; whether it takes effect depends on the loader and the Mod, and not every combination is guaranteed |
+| 在线自动翻译 / Online auto-translation | 实验功能 / Experimental |
 | 变体文件导入 / Variant-file import | 待验证；尚未使用真实导出文件验证 / Unverified with real exported files |
 | 在线详情偶发闪退 / Occasional online-details crash | [#15](https://github.com/uyujkk/Integrated_Mod_Manager/issues/15) 仍未复现 / Still unreproduced |
 
-**保存与恢复使用不同流程。** 浮窗保存前发送 F10，让加载器先落盘；普通离线恢复前应退出游戏和加载器。实验热应用会在发送 F10 时短暂把参数文件设为只读。终末地接收按键需要管理器以管理员身份运行。详见[[预设指南|组合与状态预设-v4.5]]。
+**保存与恢复使用不同流程。** 浮窗保存前发送 F10，让加载器先落盘；普通离线恢复前应退出游戏和加载器。切换状态槽位会在发送 F10 时短暂把参数文件设为只读。终末地接收按键需要管理器以管理员身份运行。详见[[预设指南|组合与状态预设-v4.5]]。
 
-**Capture and restore use different flows.** Overlay capture sends F10 to flush loader state. Exit the game and loader for ordinary offline restoration. Experimental hot apply temporarily makes the parameter file read-only around F10. Endfield input requires an elevated manager. See the [[preset guide|Combination-and-State-Presets-v4.5]].
+**Capture and restore use different flows.** Overlay capture sends F10 to flush loader state. Exit the game and loader for ordinary offline restoration. Switching a state slot temporarily makes the parameter file read-only around F10. Endfield input requires an elevated manager. See the [[preset guide|Combination-and-State-Presets-v4.5]].
 
 第三方 Mod 与加载器可能导致账号处罚；文件或模拟测试不构成所有游戏兼容、画面效果或账号安全保证。发布包整体按 **AGPL-3.0-only** 分发，源文件的单独授权范围见[许可证说明](https://github.com/uyujkk/Integrated_Mod_Manager/blob/v4.6.0/docs/LICENSING.md)。
 
@@ -164,6 +170,7 @@ Third-party Mods and loaders may lead to account penalties. File or simulated te
 
 These pages preserve their original behavior and findings. Statements such as “does not send F10” describe older releases. Use the guides above for current operation.
 
+- [[4.9.1 正式版|正式版-v4.9.1]] · [[Stable 4.9.1|Stable-Release-v4.9.1]]
 - [[4.9.0 正式版|正式版-v4.9.0]] · [[Stable 4.9.0|Stable-Release-v4.9.0]]
 - [[4.8.11 正式版|正式版-v4.8.11]] · [[Stable 4.8.11|Stable-Release-v4.8.11]]
 - [[4.8.10 正式版|正式版-v4.8.10]] · [[Stable 4.8.10|Stable-Release-v4.8.10]]
@@ -196,7 +203,7 @@ These pages preserve their original behavior and findings. Statements such as �
 
 ## 项目入口 / Project
 
-[Source](https://github.com/uyujkk/Integrated_Mod_Manager) · [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs) · [Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md) · [Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v4.9.1.md) · [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
+[Source](https://github.com/uyujkk/Integrated_Mod_Manager) · [Documentation](https://github.com/uyujkk/Integrated_Mod_Manager/tree/main/docs) · [Changelog](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/releases/CHANGELOG.md) · [Verification](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/verification/v5.0.0.md) · [Issues](https://github.com/uyujkk/Integrated_Mod_Manager/issues)
 
 维护者 / Maintainer: uyujkk。感谢 / Thanks to [CaramelizedCUDA](https://github.com/CaramelizedCUDA) for the retained Bandizip fallback ([PR #4](https://github.com/uyujkk/Integrated_Mod_Manager/pull/4)). Developer Tools are a separate download with the app's version; see [[Developer Tools|Developer-Tools]].
 

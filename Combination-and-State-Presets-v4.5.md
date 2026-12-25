@@ -4,6 +4,8 @@
 
 Applies to **v4.5.2 and v4.6.0**; locations below are for 4.6.0. The [[4.0 guide|Combination-and-State-Presets-v4.0]] preserves older behavior; it does not describe current overlay capture or F10 hot apply.
 
+> Since 5.0 the overlay has three pages: state slots and Save preset are on **Presets**, and switching slots is no longer experimental and can be turned on in the overlay. For the latest steps see [State Slots](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/State-Slots.md), [Combination Presets](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Combination-Presets.md) and [Shortcut Panel and Overlay](https://github.com/uyujkk/Integrated_Mod_Manager/blob/main/docs/guides/en/Shortcut-Panel.md).
+
 ## Repositories and Characters
 
 Switch Files, Covers or Presets at the top of Repositories. Selecting a Mod or switching views does not deploy it. Details contains Preview, Shortcuts and State Slots; deployment requires an explicit action.
